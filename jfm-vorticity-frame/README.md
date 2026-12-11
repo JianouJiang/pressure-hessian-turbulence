@@ -8,10 +8,10 @@ Does pressure increase the squared rate at which strain turns the vorticity dire
 
 | Measurement | Result |
 |---|---|
-| Swing excess above the enhanced local model | On 20 held-out cubes at 613, the excess is 0.405, 0.577 and 0.574 times conditional mean stretching. The one-sided 95% lower limits are 0.347, 0.513 and 0.504. |
+| Swing excess above the enhanced local model | On the 20 confirmatory subvolumes at 613, the excess is 0.405, 0.577 and 0.574 times conditional mean stretching. The one-sided 95% lower limits are 0.347, 0.513 and 0.504. |
 | Total swing at 2550 versus resolution-matched 613 | The full-sample intervals fall inside the prespecified margins. In 34 of 60 single-cube omissions the comparison becomes inconclusive. |
-| Spatial origin | Inside a sphere of radius four Kolmogorov lengths, three groups on the independent 320³ cubes recover 21.4%, 21.0% and 22.9% of their signed swing forcing. A prescribed twisted vortex gives 81.5% at its chosen scale. Which structures produce the remaining pressure is unresolved. |
-| Reconstruction from velocity | The strain and rotation sources recover the stored interior pressure term to 0.1% at 28 of 32 radii. The worst relative RMS error is 0.5596%. An open-space calculation on four original cubes gives a lower bound of 0.2382% for the 40-cube error at the smallest radius. |
+| Spatial origin | Inside a sphere of radius four Kolmogorov lengths, three bins on the independent 320³ subvolumes recover 21.4%, 21.0% and 22.9% of their signed swing forcing. A prescribed twisted vortex gives 81.5% at its chosen scale. Which structures produce the remaining pressure is unresolved. |
+| Reconstruction from velocity | The strain and rotation sources recover the stored interior pressure term to 0.1% at 28 of 32 radii. The worst relative RMS error is 0.5596%. An open-space calculation on four exploratory subvolumes gives a lower bound of 0.2382% for the 40-cube error at the smallest radius. |
 | Evolution budget | The two constant-observable tests leave residuals of 22.74% and 18.64% on the unsplit flux scale, above the 10% tolerance. The instantaneous external force is unavailable. |
 | Local model calibration | The adjusted model misses the 5% tolerance in 36 of 84 point estimates. One 95% interval lies wholly outside, compared with 14 for the original model. |
 

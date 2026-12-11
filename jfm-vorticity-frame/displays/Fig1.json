@@ -1,70 +1,55 @@
 {
-  "case": {
-    "kind": "inclined",
-    "tilt_deg": 30,
-    "circulation_Reynolds": 500,
-    "lambda_shape": 0.5,
-    "imposed_strain_eigenvalues_gamma": [
-      -0.7499999999999998,
-      -0.25,
-      1.0000000000000002
-    ],
-    "stretching_axis": [
-      0.4999999999999999,
-      -0.0,
-      0.8660254037844387
-    ],
-    "units": "lengths in delta=(nu/gamma)^1/2, rates in gamma (axial strain rate), nu=1"
-  },
-  "display": {
-    "panel_a": "section y=0 containing the tube axis z and the imposed stretching axis; |omega| independent of z",
-    "panel_b": "section z=0 normal to the tube",
-    "out_of_page_a": "-y (chi shown as circled cross: into page)",
-    "out_of_page_b": "+z (unit vorticity shown as circled dot: out of page)",
-    "arrow_normalization": "unit vorticity drawn with length 3.0 delta; chi and chi x e drawn 3.0 delta per unit gamma",
-    "ball": "sphere of radius 4.0 delta centred on the axis; each panel shows its central section (great circle, radius 4.0 delta)",
-    "grey_scale": "|omega|/gamma from 0 (white) to 39.787 (black), same scale in both panels",
-    "window": "+-6.0 delta, 481 cell-centred samples per side",
-    "fig_width_in": 5.3,
-    "min_font_pt": 9
-  },
-  "swing_checks": {
-    "unit_vorticity_at_centre": [
-      0.0,
-      0.0,
-      1.0
-    ],
-    "chi_at_centre_gamma": [
-      0.0,
-      0.7577722283113838,
-      0.0
-    ],
-    "chi_cross_e_at_centre_gamma": [
-      0.7577722283113838,
-      0.0,
-      0.0
-    ],
-    "chi_norm_min": 0.7577722283113838,
-    "chi_norm_max": 0.7577722283113838,
-    "max_abs_chi_dot_e": 0.0,
-    "max_abs_chi_dot_Se": 0.0,
-    "max_chi_deviation_from_centre": 0.0,
-    "points_checked": 80452,
-    "points_checked_region": "section z=0, all samples with radius <= 4.0 delta",
-    "nearest_radius_where_axial_vorticity_nonpositive": 5.904368086425507,
-    "max_abs_vorticity_beyond_that_radius": 0.013114914963668234,
-    "tilt_between_e_and_stretching_axis_deg": 29.999999999999993,
-    "T_gamma3": {
-      "released": 0.28710937500000006,
-      "from_2PEe_dot_PE2e": 0.28710937500000006,
-      "from_ambient_Hessian_projection": 0.28710937500000006
-    }
-  },
-  "core_mean": {
-    "A": 88.53505558203943,
-    "I": -0.11982705386358389,
-    "T": 0.28710937500000006,
-    "Teig": 9.310631465866098,
-    "Trot": -9.023522090866095
-  }
+ "case": {
+  "kind": "inclined",
+  "tilt_deg": 30,
+  "circulation_Reynolds": 500,
+  "lambda_shape": 0.5,
+  "imposed_strain_eigenvalues_gamma": [
+   -0.7499999999999998,
+   -0.25,
+   1.0000000000000002
+  ],
+  "stretching_axis": [
+   0.4999999999999999,
+   -0.0,
+   0.8660254037844387
+  ],
+  "units": "lengths in delta=(nu/gamma)^1/2, rates in gamma (axial strain rate), nu=1",
+  "extensional_axis": [
+   0.4999999999999999,
+   -0.0,
+   0.8660254037844387
+  ]
+ },
+ "display": {
+  "view": "orthographic 3-D view of a cube of uniform strain, azimuth -120 deg, elevation 18 deg",
+  "cube_half_size_delta": 14.0,
+  "tube_half_length_delta": 11.4,
+  "tube_surface": "|omega| equal to half its value on the axis",
+  "tube_radius_mean_delta": 1.6654573181080492,
+  "tube_radius_range_delta": [
+   1.635996545037846,
+   1.6954671988261434
+  ],
+  "panel_a": "stretching (alpha), turning of e towards the extensional axis (shaded wedge) and the swing rate chi as a 3-D arrow; strain streamlines on the rear face",
+  "panel_b": "plane normal to the tube as a disc; chi and chi_p; the half where T > 0 is shaded",
+  "arrows": "directions only"
+ },
+ "values": {
+  "alpha_gamma": 0.5625000000000001,
+  "chi_gamma": [
+   0.0,
+   0.7577722283113838,
+   0.0
+  ],
+  "chi_p_gamma2": [
+   -0.0,
+   -0.18944305707784598,
+   0.0
+  ],
+  "T_gamma3": 0.28710937500000006,
+  "T_from_released_prescribed_vortex_gamma3": 0.28710937500000006,
+  "tilt_deg": 29.999999999999993
+ },
+ "note": "The tube surface and every direction are computed from the prescribed-vortex generator; T equals the released core-mean value."
 }
