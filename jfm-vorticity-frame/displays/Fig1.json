@@ -1,0 +1,70 @@
+{
+  "case": {
+    "kind": "inclined",
+    "tilt_deg": 30,
+    "circulation_Reynolds": 500,
+    "lambda_shape": 0.5,
+    "imposed_strain_eigenvalues_gamma": [
+      -0.7499999999999998,
+      -0.25,
+      1.0000000000000002
+    ],
+    "stretching_axis": [
+      0.4999999999999999,
+      -0.0,
+      0.8660254037844387
+    ],
+    "units": "lengths in delta=(nu/gamma)^1/2, rates in gamma (axial strain rate), nu=1"
+  },
+  "display": {
+    "panel_a": "section y=0 containing the tube axis z and the imposed stretching axis; |omega| independent of z",
+    "panel_b": "section z=0 normal to the tube",
+    "out_of_page_a": "-y (chi shown as circled cross: into page)",
+    "out_of_page_b": "+z (unit vorticity shown as circled dot: out of page)",
+    "arrow_normalization": "unit vorticity drawn with length 3.0 delta; chi and chi x e drawn 3.0 delta per unit gamma",
+    "ball": "sphere of radius 4.0 delta centred on the axis; each panel shows its central section (great circle, radius 4.0 delta)",
+    "grey_scale": "|omega|/gamma from 0 (white) to 39.787 (black), same scale in both panels",
+    "window": "+-6.0 delta, 481 cell-centred samples per side",
+    "fig_width_in": 5.3,
+    "min_font_pt": 9
+  },
+  "swing_checks": {
+    "unit_vorticity_at_centre": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "chi_at_centre_gamma": [
+      0.0,
+      0.7577722283113838,
+      0.0
+    ],
+    "chi_cross_e_at_centre_gamma": [
+      0.7577722283113838,
+      0.0,
+      0.0
+    ],
+    "chi_norm_min": 0.7577722283113838,
+    "chi_norm_max": 0.7577722283113838,
+    "max_abs_chi_dot_e": 0.0,
+    "max_abs_chi_dot_Se": 0.0,
+    "max_chi_deviation_from_centre": 0.0,
+    "points_checked": 80452,
+    "points_checked_region": "section z=0, all samples with radius <= 4.0 delta",
+    "nearest_radius_where_axial_vorticity_nonpositive": 5.904368086425507,
+    "max_abs_vorticity_beyond_that_radius": 0.013114914963668234,
+    "tilt_between_e_and_stretching_axis_deg": 29.999999999999993,
+    "T_gamma3": {
+      "released": 0.28710937500000006,
+      "from_2PEe_dot_PE2e": 0.28710937500000006,
+      "from_ambient_Hessian_projection": 0.28710937500000006
+    }
+  },
+  "core_mean": {
+    "A": 88.53505558203943,
+    "I": -0.11982705386358389,
+    "T": 0.28710937500000006,
+    "Teig": 9.310631465866098,
+    "Trot": -9.023522090866095
+  }
+}

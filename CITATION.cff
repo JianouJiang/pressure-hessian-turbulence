@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this release when using its analysis, derived records or model weights, and acknowledge the upstream turbulence datasets."
+title: "Pressure-Hessian forcing in the vorticity frame: code and derived data"
+type: software
+authors:
+  - family-names: Jiang
+    given-names: Jianou
+    orcid: "https://orcid.org/0009-0004-6581-0319"
+    affiliation: "Department of Engineering Science, University of Oxford, Parks Road, Oxford OX1 3PJ, UK"
+    email: "jianou.jiang@eng.ox.ac.uk"
+  - family-names: Rosic
+    given-names: Budimir
+    affiliation: "Department of Engineering Science, University of Oxford, Parks Road, Oxford OX1 3PJ, UK"
+version: "0.2.0"
+date-released: 2026-12-11
+repository-code: "https://github.com/JianouJiang/pressure-hessian-turbulence"
+url: "https://github.com/JianouJiang/pressure-hessian-turbulence/releases/tag/jfm-v0.2.0"
+license: MIT

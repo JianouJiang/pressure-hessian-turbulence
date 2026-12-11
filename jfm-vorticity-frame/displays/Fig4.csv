@@ -1,0 +1,1052 @@
+panel,series,cell,R_over_eta,value,ci_low,ci_high,plotted
+a,DNS shell increment T,18,0.5550259743,0.002487101527,0.001774006962,0.003416093067,True
+a,Gaussian-field shell prediction T,18,0.5550259743,0.0001200152007,,,True
+a,DNS shell increment T,18,1.110051949,0.004338619581,0.003113255461,0.005951659811,True
+a,Gaussian-field shell prediction T,18,1.110051949,0.0002032217306,,,True
+a,DNS shell increment T,18,1.665077923,0.009612922647,0.006969067008,0.01316228573,True
+a,Gaussian-field shell prediction T,18,1.665077923,0.0004259961024,,,True
+a,DNS shell increment T,18,2.220103897,0.009768599568,0.007141520045,0.01337523505,True
+a,Gaussian-field shell prediction T,18,2.220103897,0.0004042000164,,,True
+a,DNS shell increment T,18,2.775129872,0.01481724333,0.0109393658,0.02029318271,True
+a,Gaussian-field shell prediction T,18,2.775129872,0.0005642041004,,,True
+a,DNS shell increment T,18,3.330155846,0.01784761176,0.01326763008,0.02450428606,True
+a,Gaussian-field shell prediction T,18,3.330155846,0.0006188315447,,,True
+a,DNS shell increment T,18,3.88518182,0.01716351172,0.01279109738,0.02366934937,True
+a,Gaussian-field shell prediction T,18,3.88518182,0.0005436170326,,,True
+a,DNS shell increment T,18,4.440207795,0.0193690164,0.01443694365,0.02685151264,True
+a,Gaussian-field shell prediction T,18,4.440207795,0.000565653104,,,True
+a,DNS shell increment T,18,4.995233769,0.02165479292,0.01608105623,0.03023804591,True
+a,Gaussian-field shell prediction T,18,4.995233769,0.000583614337,,,True
+a,DNS shell increment T,18,5.550259743,0.01984319949,0.01462915297,0.02794991001,True
+a,Gaussian-field shell prediction T,18,5.550259743,0.0004985563312,,,True
+a,DNS shell increment T,18,6.105285718,0.02037073492,0.01485723832,0.0289824459,True
+a,Gaussian-field shell prediction T,18,6.105285718,0.0004837270452,,,True
+a,DNS shell increment T,18,6.660311692,0.01835922617,0.01323122866,0.02637275238,True
+a,Gaussian-field shell prediction T,18,6.660311692,0.0004159923944,,,True
+a,DNS shell increment T,18,7.215337666,0.01873243473,0.0132862702,0.02722448664,True
+a,Gaussian-field shell prediction T,18,7.215337666,0.0004097659484,,,True
+a,DNS shell increment T,18,7.770363641,0.01716859571,0.01202480756,0.02515568761,True
+a,Gaussian-field shell prediction T,18,7.770363641,0.000364524932,,,True
+a,DNS shell increment T,18,8.325389615,0.01527235447,0.01055232117,0.02255962931,True
+a,Gaussian-field shell prediction T,18,8.325389615,0.0003180358515,,,True
+a,DNS shell increment T,18,8.880415589,0.01353070195,0.009276563716,0.02005241932,True
+a,Gaussian-field shell prediction T,18,8.880415589,0.0002775895459,,,True
+a,DNS shell increment T,18,9.435441564,0.01252854337,0.008547282904,0.01857467947,True
+a,Gaussian-field shell prediction T,18,9.435441564,0.0002545309455,,,True
+a,DNS shell increment T,18,9.990467538,0.01143031211,0.007735575191,0.01697922169,True
+a,Gaussian-field shell prediction T,18,9.990467538,0.0002317573166,,,True
+a,DNS shell increment T,18,10.54549351,0.009863193681,0.006668081836,0.01458802905,True
+a,Gaussian-field shell prediction T,18,10.54549351,0.0001997686112,,,True
+a,DNS shell increment T,18,11.10051949,0.008671300891,0.005814939753,0.01280509472,True
+a,Gaussian-field shell prediction T,18,11.10051949,0.0001773911283,,,True
+a,DNS shell increment T,18,11.65554546,0.007987990499,0.005330848858,0.01172915986,True
+a,Gaussian-field shell prediction T,18,11.65554546,0.0001653425566,,,True
+a,DNS shell increment T,18,12.21057144,0.006411070651,0.004264105328,0.009357161509,True
+a,Gaussian-field shell prediction T,18,12.21057144,0.0001347847519,,,True
+a,DNS shell increment T,18,12.76559741,0.005878832755,0.00386609087,0.008535258009,True
+a,Gaussian-field shell prediction T,18,12.76559741,0.0001264322416,,,True
+a,DNS shell increment T,18,13.32062338,0.005049580399,0.003272335909,0.007289442607,True
+a,Gaussian-field shell prediction T,18,13.32062338,0.0001107205507,,,True
+a,DNS shell increment T,18,13.87564936,0.004365452643,0.002754654007,0.006293793802,True
+a,Gaussian-field shell prediction T,18,13.87564936,9.860266822e-05,,,True
+a,DNS shell increment T,18,14.43067533,0.00385918186,0.002391059018,0.005534288776,True
+a,Gaussian-field shell prediction T,18,14.43067533,8.928152097e-05,,,True
+a,DNS shell increment T,18,14.98570131,0.003384219219,0.001976986816,0.004899100871,True
+a,Gaussian-field shell prediction T,18,14.98570131,7.99546876e-05,,,True
+a,DNS shell increment T,18,15.54072728,0.002861215518,0.001526330935,0.004221622057,True
+a,Gaussian-field shell prediction T,18,15.54072728,6.941663349e-05,,,True
+a,DNS shell increment T,18,16.09575326,0.002459494453,0.001204536866,0.003692945303,True
+a,Gaussian-field shell prediction T,18,16.09575326,6.10503902e-05,,,True
+a,DNS shell increment T,18,16.65077923,0.002206464198,0.0009364786414,0.003414958089,True
+a,Gaussian-field shell prediction T,18,16.65077923,5.677797061e-05,,,True
+a,DNS shell increment T,18,17.2058052,0.001854666435,0.0006515755906,0.002979893104,True
+a,Gaussian-field shell prediction T,18,17.2058052,4.852240438e-05,,,True
+a,DNS shell increment T,18,17.76083118,0.001613482945,0.0003948226164,0.002727051641,True
+a,Gaussian-field shell prediction T,18,17.76083118,4.482037442e-05,,,True
+a,DNS shell increment T,19,0.5550259743,0.003233308874,0.002444038267,0.004022579482,True
+a,Gaussian-field shell prediction T,19,0.5550259743,-4.34181052e-05,,,True
+a,DNS shell increment T,19,1.110051949,0.005638215045,0.004266547151,0.007009882938,True
+a,Gaussian-field shell prediction T,19,1.110051949,-7.351987434e-05,,,True
+a,DNS shell increment T,19,1.665077923,0.01247375734,0.009457034134,0.01549048055,True
+a,Gaussian-field shell prediction T,19,1.665077923,-0.0001541133413,,,True
+a,DNS shell increment T,19,2.220103897,0.01265134346,0.009605623005,0.01569706392,True
+a,Gaussian-field shell prediction T,19,2.220103897,-0.0001462281339,,,True
+a,DNS shell increment T,19,2.775129872,0.01908201136,0.01450874059,0.02365528213,True
+a,Gaussian-field shell prediction T,19,2.775129872,-0.000204113086,,,True
+a,DNS shell increment T,19,3.330155846,0.02278854452,0.01733956931,0.02823751973,True
+a,Gaussian-field shell prediction T,19,3.330155846,-0.0002238757503,,,True
+a,DNS shell increment T,19,3.88518182,0.02167520574,0.01648930548,0.026861106,True
+a,Gaussian-field shell prediction T,19,3.88518182,-0.0001966652672,,,True
+a,DNS shell increment T,19,4.440207795,0.02416407122,0.01837447661,0.02995366583,True
+a,Gaussian-field shell prediction T,19,4.440207795,-0.0002046372945,,,True
+a,DNS shell increment T,19,4.995233769,0.02664976921,0.02023337553,0.03306616288,True
+a,Gaussian-field shell prediction T,19,4.995233769,-0.0002111351606,,,True
+a,DNS shell increment T,19,5.550259743,0.02413961853,0.018272975,0.03000626205,True
+a,Gaussian-field shell prediction T,19,5.550259743,-0.0001803635798,,,True
+a,DNS shell increment T,19,6.105285718,0.02462511103,0.01855737381,0.03069284825,True
+a,Gaussian-field shell prediction T,19,6.105285718,-0.0001749987636,,,True
+a,DNS shell increment T,19,6.660311692,0.02213267656,0.01656819172,0.0276971614,True
+a,Gaussian-field shell prediction T,19,6.660311692,-0.0001504942827,,,True
+a,DNS shell increment T,19,7.215337666,0.02272174367,0.01685708899,0.02858639834,True
+a,Gaussian-field shell prediction T,19,7.215337666,-0.0001482417306,,,True
+a,DNS shell increment T,19,7.770363641,0.0209794754,0.01536466327,0.02659428753,True
+a,Gaussian-field shell prediction T,19,7.770363641,-0.0001318748105,,,True
+a,DNS shell increment T,19,8.325389615,0.01892671357,0.01365081476,0.02420261237,True
+a,Gaussian-field shell prediction T,19,8.325389615,-0.000115056376,,,True
+a,DNS shell increment T,19,8.880415589,0.01701470426,0.01205025822,0.0219791503,True
+a,Gaussian-field shell prediction T,19,8.880415589,-0.0001004240466,,,True
+a,DNS shell increment T,19,9.435441564,0.01604692302,0.01113344383,0.0209604022,True
+a,Gaussian-field shell prediction T,19,9.435441564,-9.208209711e-05,,,True
+a,DNS shell increment T,19,9.990467538,0.01495466052,0.01016034443,0.0197489766,True
+a,Gaussian-field shell prediction T,19,9.990467538,-8.384324229e-05,,,True
+a,DNS shell increment T,19,10.54549351,0.01322152989,0.00880326414,0.01763979564,True
+a,Gaussian-field shell prediction T,19,10.54549351,-7.227063344e-05,,,True
+a,DNS shell increment T,19,11.10051949,0.01198768105,0.00787199021,0.01610337189,True
+a,Gaussian-field shell prediction T,19,11.10051949,-6.417509302e-05,,,True
+a,DNS shell increment T,19,11.65554546,0.01141170837,0.00740935704,0.0154140597,True
+a,Gaussian-field shell prediction T,19,11.65554546,-5.981626055e-05,,,True
+a,DNS shell increment T,19,12.21057144,0.009439118755,0.006086793962,0.01279144355,True
+a,Gaussian-field shell prediction T,19,12.21057144,-4.876131109e-05,,,True
+a,DNS shell increment T,19,12.76559741,0.008979581298,0.005780647283,0.01217851531,True
+a,Gaussian-field shell prediction T,19,12.76559741,-4.573960908e-05,,,True
+a,DNS shell increment T,19,13.32062338,0.007972615022,0.005128766539,0.0108164635,True
+a,Gaussian-field shell prediction T,19,13.32062338,-4.005556371e-05,,,True
+a,DNS shell increment T,19,13.87564936,0.007167127099,0.0046305412,0.009703712998,True
+a,Gaussian-field shell prediction T,19,13.87564936,-3.567165656e-05,,,True
+a,DNS shell increment T,19,14.43067533,0.006579388003,0.004278199413,0.008880576592,True
+a,Gaussian-field shell prediction T,19,14.43067533,-3.229952912e-05,,,True
+a,DNS shell increment T,19,14.98570131,0.005976000103,0.003897967197,0.008054033009,True
+a,Gaussian-field shell prediction T,19,14.98570131,-2.89253446e-05,,,True
+a,DNS shell increment T,19,15.54072728,0.005267862852,0.003451640262,0.007084085443,True
+a,Gaussian-field shell prediction T,19,15.54072728,-2.511297467e-05,,,True
+a,DNS shell increment T,19,16.09575326,0.004735616744,0.003111639789,0.006359593698,True
+a,Gaussian-field shell prediction T,19,16.09575326,-2.208630447e-05,,,True
+a,DNS shell increment T,19,16.65077923,0.004512663059,0.002967085044,0.006058241073,True
+a,Gaussian-field shell prediction T,19,16.65077923,-2.05406639e-05,,,True
+a,DNS shell increment T,19,17.2058052,0.003977172188,0.002593165562,0.005361178814,True
+a,Gaussian-field shell prediction T,19,17.2058052,-1.755403354e-05,,,True
+a,DNS shell increment T,19,17.76083118,0.003797252557,0.002461156264,0.00513334885,True
+a,Gaussian-field shell prediction T,19,17.76083118,-1.62147438e-05,,,True
+a,DNS shell increment T,20,0.5550259743,0.00379793597,0.003215625799,0.004380246141,True
+a,Gaussian-field shell prediction T,20,0.5550259743,-0.0002858019904,,,True
+a,DNS shell increment T,20,1.110051949,0.006582191723,0.005586595066,0.007577788381,True
+a,Gaussian-field shell prediction T,20,1.110051949,-0.0004839484892,,,True
+a,DNS shell increment T,20,1.665077923,0.01439942558,0.01227473086,0.01652412029,True
+a,Gaussian-field shell prediction T,20,1.665077923,-0.001014459279,,,True
+a,DNS shell increment T,20,2.220103897,0.01444603618,0.01238316498,0.01650890739,True
+a,Gaussian-field shell prediction T,20,2.220103897,-0.0009625544807,,,True
+a,DNS shell increment T,20,2.775129872,0.02145959708,0.01850220427,0.0244169899,True
+a,Gaussian-field shell prediction T,20,2.775129872,-0.001343585262,,,True
+a,DNS shell increment T,20,3.330155846,0.02523102262,0.02189028211,0.02857176313,True
+a,Gaussian-field shell prediction T,20,3.330155846,-0.001473674052,,,True
+a,DNS shell increment T,20,3.88518182,0.02366093705,0.02066121777,0.02666065633,True
+a,Gaussian-field shell prediction T,20,3.88518182,-0.001294559597,,,True
+a,DNS shell increment T,20,4.440207795,0.026044412,0.02283644171,0.0292523823,True
+a,Gaussian-field shell prediction T,20,4.440207795,-0.001347035892,,,True
+a,DNS shell increment T,20,4.995233769,0.02841493786,0.02501417936,0.03181569635,True
+a,Gaussian-field shell prediction T,20,4.995233769,-0.001389808442,,,True
+a,DNS shell increment T,20,5.550259743,0.0254991873,0.02250740809,0.02849096652,True
+a,Gaussian-field shell prediction T,20,5.550259743,-0.001187252872,,,True
+a,DNS shell increment T,20,6.105285718,0.02582908801,0.02281030794,0.02884786807,True
+a,Gaussian-field shell prediction T,20,6.105285718,-0.001151938683,,,True
+a,DNS shell increment T,20,6.660311692,0.02313168609,0.02040678659,0.02585658559,True
+a,Gaussian-field shell prediction T,20,6.660311692,-0.0009906366326,,,True
+a,DNS shell increment T,20,7.215337666,0.02358666289,0.02075579508,0.02641753069,True
+a,Gaussian-field shell prediction T,20,7.215337666,-0.0009758090885,,,True
+a,DNS shell increment T,20,7.770363641,0.02169781591,0.01901858056,0.02437705126,True
+a,Gaussian-field shell prediction T,20,7.770363641,-0.0008680729648,,,True
+a,DNS shell increment T,20,8.325389615,0.01947790378,0.01697638965,0.02197941791,True
+a,Gaussian-field shell prediction T,20,8.325389615,-0.0007573647239,,,True
+a,DNS shell increment T,20,8.880415589,0.01745109832,0.01510420121,0.01979799542,True
+a,Gaussian-field shell prediction T,20,8.880415589,-0.0006610466362,,,True
+a,DNS shell increment T,20,9.435441564,0.01638940553,0.01406183951,0.01871697155,True
+a,Gaussian-field shell prediction T,20,9.435441564,-0.0006061353094,,,True
+a,DNS shell increment T,20,9.990467538,0.01522642412,0.01292596483,0.01752688342,True
+a,Gaussian-field shell prediction T,20,9.990467538,-0.0005519026087,,,True
+a,DNS shell increment T,20,10.54549351,0.01340509232,0.01123323285,0.01557695179,True
+a,Gaussian-field shell prediction T,20,10.54549351,-0.0004757252945,,,True
+a,DNS shell increment T,20,11.10051949,0.01215348738,0.01003800027,0.01426897449,True
+a,Gaussian-field shell prediction T,20,11.10051949,-0.0004224359684,,,True
+a,DNS shell increment T,20,11.65554546,0.01156298485,0.009400753234,0.01372521646,True
+a,Gaussian-field shell prediction T,20,11.65554546,-0.0003937437214,,,True
+a,DNS shell increment T,20,12.21057144,0.009610547961,0.007682412828,0.01153868309,True
+a,Gaussian-field shell prediction T,20,12.21057144,-0.0003209739277,,,True
+a,DNS shell increment T,20,12.76559741,0.009204802954,0.007243839997,0.01116576591,True
+a,Gaussian-field shell prediction T,20,12.76559741,-0.0003010834133,,,True
+a,DNS shell increment T,20,13.32062338,0.008242711838,0.006385600416,0.01009982326,True
+a,Gaussian-field shell prediction T,20,13.32062338,-0.0002636678819,,,True
+a,DNS shell increment T,20,13.87564936,0.007497117991,0.00572188437,0.009272351612,True
+a,Gaussian-field shell prediction T,20,13.87564936,-0.0002348105795,,,True
+a,DNS shell increment T,20,14.43067533,0.006947853245,0.005212884078,0.008682822412,True
+a,Gaussian-field shell prediction T,20,14.43067533,-0.000212613371,,,True
+a,DNS shell increment T,20,14.98570131,0.006374896623,0.004708432275,0.008041360972,True
+a,Gaussian-field shell prediction T,20,14.98570131,-0.0001904026216,,,True
+a,DNS shell increment T,20,15.54072728,0.00567281604,0.004132077058,0.007213555022,True
+a,Gaussian-field shell prediction T,20,15.54072728,-0.0001653074935,,,True
+a,DNS shell increment T,20,16.09575326,0.005115531699,0.00366368642,0.006567376979,True
+a,Gaussian-field shell prediction T,20,16.09575326,-0.0001453842757,,,True
+a,DNS shell increment T,20,16.65077923,0.004875317397,0.003436338655,0.006314296138,True
+a,Gaussian-field shell prediction T,20,16.65077923,-0.0001352100143,,,True
+a,DNS shell increment T,20,17.2058052,0.004279640942,0.002960974,0.005598307884,True
+a,Gaussian-field shell prediction T,20,17.2058052,-0.0001155503608,,,True
+a,DNS shell increment T,20,17.76083118,0.004041716582,0.002748268377,0.005335164788,True
+a,Gaussian-field shell prediction T,20,17.76083118,-0.0001067344148,,,True
+b,DNS shell increment I,18,0.5550259743,0.002649523683,0.0002565813064,0.005003700133,True
+b,Gaussian-field shell prediction I,18,0.5550259743,-0.0007565631624,,,True
+b,DNS shell increment I,18,1.110051949,0.004525317121,0.0004019597322,0.008562936649,True
+b,Gaussian-field shell prediction I,18,1.110051949,-0.001281088347,,,True
+b,DNS shell increment I,18,1.665077923,0.00963060222,0.0006878878584,0.01830572598,True
+b,Gaussian-field shell prediction I,18,1.665077923,-0.002685434482,,,True
+b,DNS shell increment I,18,2.220103897,0.009311404642,0.0004905060369,0.01776845155,True
+b,Gaussian-field shell prediction I,18,2.220103897,-0.002548034256,,,True
+b,DNS shell increment I,18,2.775129872,0.01321739602,0.0002061929185,0.02550128044,True
+b,Gaussian-field shell prediction I,18,2.775129872,-0.003556683119,,,True
+b,DNS shell increment I,18,3.330155846,0.01466920368,-0.0005730968777,0.0288078476,True
+b,Gaussian-field shell prediction I,18,3.330155846,-0.003901048764,,,True
+b,DNS shell increment I,18,3.88518182,0.01284388873,-0.001429424484,0.02584520726,True
+b,Gaussian-field shell prediction I,18,3.88518182,-0.003426904416,,,True
+b,DNS shell increment I,18,4.440207795,0.01302660645,-0.002855430534,0.0272814894,True
+b,Gaussian-field shell prediction I,18,4.440207795,-0.003565817484,,,True
+b,DNS shell increment I,18,4.995233769,0.01258975136,-0.004937581457,0.02806655919,True
+b,Gaussian-field shell prediction I,18,4.995233769,-0.003679043203,,,True
+b,DNS shell increment I,18,5.550259743,0.009563265694,-0.006347277806,0.02337776439,True
+b,Gaussian-field shell prediction I,18,5.550259743,-0.003142846508,,,True
+b,DNS shell increment I,18,6.105285718,0.007752823374,-0.008574847937,0.02170932873,True
+b,Gaussian-field shell prediction I,18,6.105285718,-0.003049364254,,,True
+b,DNS shell increment I,18,6.660311692,0.005097338817,-0.00972313303,0.01755957575,True
+b,Gaussian-field shell prediction I,18,6.660311692,-0.002622372162,,,True
+b,DNS shell increment I,18,7.215337666,0.00321882907,-0.01210646391,0.01588453119,True
+b,Gaussian-field shell prediction I,18,7.215337666,-0.002583121303,,,True
+b,DNS shell increment I,18,7.770363641,0.001074232386,-0.01326873586,0.01268830465,True
+b,Gaussian-field shell prediction I,18,7.770363641,-0.00229792671,,,True
+b,DNS shell increment I,18,8.325389615,-0.0006658917905,-0.01377105532,0.009724841058,True
+b,Gaussian-field shell prediction I,18,8.325389615,-0.002004864451,,,True
+b,DNS shell increment I,18,8.880415589,-0.00196199711,-0.01396463791,0.007347900022,True
+b,Gaussian-field shell prediction I,18,8.880415589,-0.001749895209,,,True
+b,DNS shell increment I,18,9.435441564,-0.003095158769,-0.01466138771,0.005671914509,True
+b,Gaussian-field shell prediction I,18,9.435441564,-0.001604536224,,,True
+b,DNS shell increment I,18,9.990467538,-0.004250697766,-0.01529551561,0.003864854106,True
+b,Gaussian-field shell prediction I,18,9.990467538,-0.001460973671,,,True
+b,DNS shell increment I,18,10.54549351,-0.004798121978,-0.01485924067,0.002403588693,True
+b,Gaussian-field shell prediction I,18,10.54549351,-0.001259320247,,,True
+b,DNS shell increment I,18,11.10051949,-0.005128418571,-0.01453772915,0.001467293174,True
+b,Gaussian-field shell prediction I,18,11.10051949,-0.001118254956,,,True
+b,DNS shell increment I,18,11.65554546,-0.00564003393,-0.01492107169,0.0007472838768,True
+b,Gaussian-field shell prediction I,18,11.65554546,-0.001042302031,,,True
+b,DNS shell increment I,18,12.21057144,-0.005454642248,-0.0135248726,-1.864849479e-05,True
+b,Gaussian-field shell prediction I,18,12.21057144,-0.0008496688546,,,True
+b,DNS shell increment I,18,12.76559741,-0.005590748276,-0.01355924158,-0.0002532080192,True
+b,Gaussian-field shell prediction I,18,12.76559741,-0.0007970155107,,,True
+b,DNS shell increment I,18,13.32062338,-0.005264336729,-0.01259810519,-0.0003597915759,True
+b,Gaussian-field shell prediction I,18,13.32062338,-0.0006979706694,,,True
+b,DNS shell increment I,18,13.87564936,-0.004954337131,-0.01175862664,-0.0003951275886,True
+b,Gaussian-field shell prediction I,18,13.87564936,-0.0006215808167,,,True
+b,DNS shell increment I,18,14.43067533,-0.004927293907,-0.01139633207,-0.0006109952292,True
+b,Gaussian-field shell prediction I,18,14.43067533,-0.000562821288,,,True
+b,DNS shell increment I,18,14.98570131,-0.00446292678,-0.01038570334,-0.000472347235,True
+b,Gaussian-field shell prediction I,18,14.98570131,-0.0005040259145,,,True
+b,DNS shell increment I,18,15.54072728,-0.00383611274,-0.009021220812,-0.0002902582903,True
+b,Gaussian-field shell prediction I,18,15.54072728,-0.0004375951333,,,True
+b,DNS shell increment I,18,16.09575326,-0.003545367264,-0.00820745078,-0.0003413628135,True
+b,Gaussian-field shell prediction I,18,16.09575326,-0.0003848552183,,,True
+b,DNS shell increment I,18,16.65077923,-0.003384591014,-0.007781265953,-0.0003246642725,True
+b,Gaussian-field shell prediction I,18,16.65077923,-0.000357922336,,,True
+b,DNS shell increment I,18,17.2058052,-0.003070047612,-0.006901812891,-0.0003827709215,True
+b,Gaussian-field shell prediction I,18,17.2058052,-0.0003058801176,,,True
+b,DNS shell increment I,18,17.76083118,-0.002963201697,-0.006565335025,-0.0003951224449,True
+b,Gaussian-field shell prediction I,18,17.76083118,-0.0002825429113,,,True
+b,DNS shell increment I,19,0.5550259743,0.003547622333,0.001641115186,0.005454129481,True
+b,Gaussian-field shell prediction I,19,0.5550259743,-0.002186657697,,,True
+b,DNS shell increment I,19,1.110051949,0.006054581648,0.002834673349,0.009274489946,True
+b,Gaussian-field shell prediction I,19,1.110051949,-0.003702667318,,,True
+b,DNS shell increment I,19,1.665077923,0.01283642595,0.006108613749,0.01956423815,True
+b,Gaussian-field shell prediction I,19,1.665077923,-0.007761580622,,,True
+b,DNS shell increment I,19,2.220103897,0.01230129549,0.005980481369,0.01862210961,True
+b,Gaussian-field shell prediction I,19,2.220103897,-0.007364459433,,,True
+b,DNS shell increment I,19,2.775129872,0.01715330122,0.008353817325,0.02595278511,True
+b,Gaussian-field shell prediction I,19,2.775129872,-0.01027970817,,,True
+b,DNS shell increment I,19,3.330155846,0.01847889613,0.008843470142,0.02811432211,True
+b,Gaussian-field shell prediction I,19,3.330155846,-0.01127501143,,,True
+b,DNS shell increment I,19,3.88518182,0.01556478283,0.007112644091,0.02401692157,True
+b,Gaussian-field shell prediction I,19,3.88518182,-0.009904615095,,,True
+b,DNS shell increment I,19,4.440207795,0.01517492123,0.006279869651,0.0240699728,True
+b,Gaussian-field shell prediction I,19,4.440207795,-0.01030610878,,,True
+b,DNS shell increment I,19,4.995233769,0.01404687023,0.004764068649,0.0233296718,True
+b,Gaussian-field shell prediction I,19,4.995233769,-0.01063335956,,,True
+b,DNS shell increment I,19,5.550259743,0.01018683949,0.002181347866,0.01819233112,True
+b,Gaussian-field shell prediction I,19,5.550259743,-0.009083616346,,,True
+b,DNS shell increment I,19,6.105285718,0.00781518213,2.218613233e-05,0.01560817813,True
+b,Gaussian-field shell prediction I,19,6.105285718,-0.008813429135,,,True
+b,DNS shell increment I,19,6.660311692,0.004667286137,-0.001960895331,0.0112954676,True
+b,Gaussian-field shell prediction I,19,6.660311692,-0.007579314668,,,True
+b,DNS shell increment I,19,7.215337666,0.002203626537,-0.004221859818,0.008629112893,True
+b,Gaussian-field shell prediction I,19,7.215337666,-0.00746586982,,,True
+b,DNS shell increment I,19,7.770363641,-0.0004048909765,-0.005965672544,0.005155890591,True
+b,Gaussian-field shell prediction I,19,7.770363641,-0.006641585763,,,True
+b,DNS shell increment I,19,8.325389615,-0.00252857211,-0.007293349249,0.002236205029,True
+b,Gaussian-field shell prediction I,19,8.325389615,-0.005794562175,,,True
+b,DNS shell increment I,19,8.880415589,-0.004054632489,-0.008171898723,6.263374453e-05,True
+b,Gaussian-field shell prediction I,19,8.880415589,-0.005057636979,,,True
+b,DNS shell increment I,19,9.435441564,-0.005422834486,-0.009244934984,-0.001600733988,True
+b,Gaussian-field shell prediction I,19,9.435441564,-0.004637512979,,,True
+b,DNS shell increment I,19,9.990467538,-0.006687824514,-0.01030582832,-0.003069820712,True
+b,Gaussian-field shell prediction I,19,9.990467538,-0.004222581116,,,True
+b,DNS shell increment I,19,10.54549351,-0.007154004119,-0.01047870159,-0.003829306648,True
+b,Gaussian-field shell prediction I,19,10.54549351,-0.003639752038,,,True
+b,DNS shell increment I,19,11.10051949,-0.007588290568,-0.01082023567,-0.004356345467,True
+b,Gaussian-field shell prediction I,19,11.10051949,-0.00323203789,,,True
+b,DNS shell increment I,19,11.65554546,-0.008276070465,-0.01167435366,-0.004877787267,True
+b,Gaussian-field shell prediction I,19,11.65554546,-0.003012514847,,,True
+b,DNS shell increment I,19,12.21057144,-0.00788240353,-0.01100641633,-0.00475839073,True
+b,Gaussian-field shell prediction I,19,12.21057144,-0.002455756549,,,True
+b,DNS shell increment I,19,12.76559741,-0.008352157164,-0.0117080622,-0.004996252125,True
+b,Gaussian-field shell prediction I,19,12.76559741,-0.002303575151,,,True
+b,DNS shell increment I,19,13.32062338,-0.008187841329,-0.01155680235,-0.004818880312,True
+b,Gaussian-field shell prediction I,19,13.32062338,-0.002017310666,,,True
+b,DNS shell increment I,19,13.87564936,-0.008117211177,-0.01150720455,-0.004727217803,True
+b,Gaussian-field shell prediction I,19,13.87564936,-0.001796524791,,,True
+b,DNS shell increment I,19,14.43067533,-0.008212704835,-0.01167730426,-0.004748105411,True
+b,Gaussian-field shell prediction I,19,14.43067533,-0.001626694984,,,True
+b,DNS shell increment I,19,14.98570131,-0.007995065133,-0.01145405339,-0.004536076872,True
+b,Gaussian-field shell prediction I,19,14.98570131,-0.001456761577,,,True
+b,DNS shell increment I,19,15.54072728,-0.00745220026,-0.01077591379,-0.004128486725,True
+b,Gaussian-field shell prediction I,19,15.54072728,-0.001264759922,,,True
+b,DNS shell increment I,19,16.09575326,-0.007108470096,-0.01032087237,-0.003896067817,True
+b,Gaussian-field shell prediction I,19,16.09575326,-0.001112328312,,,True
+b,DNS shell increment I,19,16.65077923,-0.007109559837,-0.01037134773,-0.003847771947,True
+b,Gaussian-field shell prediction I,19,16.65077923,-0.001034485513,,,True
+b,DNS shell increment I,19,17.2058052,-0.006527878604,-0.009547759597,-0.003507997611,True
+b,Gaussian-field shell prediction I,19,17.2058052,-0.000884070421,,,True
+b,DNS shell increment I,19,17.76083118,-0.006472937559,-0.00950652029,-0.003439354829,True
+b,Gaussian-field shell prediction I,19,17.76083118,-0.0008166200291,,,True
+b,DNS shell increment I,20,0.5550259743,0.005012027663,0.003169829187,0.006854226138,True
+b,Gaussian-field shell prediction I,20,0.5550259743,-0.004655779462,,,True
+b,DNS shell increment I,20,1.110051949,0.008387565364,0.005360793708,0.01141433702,True
+b,Gaussian-field shell prediction I,20,1.110051949,-0.007883631021,,,True
+b,DNS shell increment I,20,1.665077923,0.01703772913,0.0110325399,0.02304291836,True
+b,Gaussian-field shell prediction I,20,1.665077923,-0.01652577251,,,True
+b,DNS shell increment I,20,2.220103897,0.01530722826,0.01001884782,0.0205956087,True
+b,Gaussian-field shell prediction I,20,2.220103897,-0.01568023154,,,True
+b,DNS shell increment I,20,2.775129872,0.01941977404,0.0126198866,0.02621966148,True
+b,Gaussian-field shell prediction I,20,2.775129872,-0.02188730967,,,True
+b,DNS shell increment I,20,3.330155846,0.01824822885,0.01141928735,0.02507717035,True
+b,Gaussian-field shell prediction I,20,3.330155846,-0.02400648567,,,True
+b,DNS shell increment I,20,3.88518182,0.01294952657,0.007402112143,0.018496941,True
+b,Gaussian-field shell prediction I,20,3.88518182,-0.02108867044,,,True
+b,DNS shell increment I,20,4.440207795,0.01008893494,0.0045723908,0.01560547907,True
+b,Gaussian-field shell prediction I,20,4.440207795,-0.02194352122,,,True
+b,DNS shell increment I,20,4.995233769,0.006560648557,0.001026957592,0.01209433952,True
+b,Gaussian-field shell prediction I,20,4.995233769,-0.02264029579,,,True
+b,DNS shell increment I,20,5.550259743,0.002428656998,-0.002232382747,0.007089696742,True
+b,Gaussian-field shell prediction I,20,5.550259743,-0.01934061947,,,True
+b,DNS shell increment I,20,6.105285718,-0.0005085969157,-0.005033726844,0.004016533012,True
+b,Gaussian-field shell prediction I,20,6.105285718,-0.0187653433,,,True
+b,DNS shell increment I,20,6.660311692,-0.00288425494,-0.006878984595,0.001110474716,True
+b,Gaussian-field shell prediction I,20,6.660311692,-0.01613769618,,,True
+b,DNS shell increment I,20,7.215337666,-0.00513359013,-0.009104125365,-0.001163054894,True
+b,Gaussian-field shell prediction I,20,7.215337666,-0.01589615211,,,True
+b,DNS shell increment I,20,7.770363641,-0.006724554365,-0.01038973019,-0.003059378536,True
+b,Gaussian-field shell prediction I,20,7.770363641,-0.01414110614,,,True
+b,DNS shell increment I,20,8.325389615,-0.007747036521,-0.01106276738,-0.00443130566,True
+b,Gaussian-field shell prediction I,20,8.325389615,-0.0123376437,,,True
+b,DNS shell increment I,20,8.880415589,-0.008395221099,-0.01143896411,-0.005351478088,True
+b,Gaussian-field shell prediction I,20,8.880415589,-0.01076860014,,,True
+b,DNS shell increment I,20,9.435441564,-0.009253727589,-0.01221263407,-0.006294821107,True
+b,Gaussian-field shell prediction I,20,9.435441564,-0.009874082127,,,True
+b,DNS shell increment I,20,9.990467538,-0.009979921961,-0.01288013013,-0.007079713795,True
+b,Gaussian-field shell prediction I,20,9.990467538,-0.008990619091,,,True
+b,DNS shell increment I,20,10.54549351,-0.009984618242,-0.01270288243,-0.007266354052,True
+b,Gaussian-field shell prediction I,20,10.54549351,-0.007749673306,,,True
+b,DNS shell increment I,20,11.10051949,-0.01010766918,-0.01272803743,-0.007487300936,True
+b,Gaussian-field shell prediction I,20,11.10051949,-0.006881578058,,,True
+b,DNS shell increment I,20,11.65554546,-0.01064238526,-0.0133674602,-0.007917310332,True
+b,Gaussian-field shell prediction I,20,11.65554546,-0.006414174825,,,True
+b,DNS shell increment I,20,12.21057144,-0.009736624001,-0.01226394886,-0.007209299145,True
+b,Gaussian-field shell prediction I,20,12.21057144,-0.005228738326,,,True
+b,DNS shell increment I,20,12.76559741,-0.01003635043,-0.01270196943,-0.007370731434,True
+b,Gaussian-field shell prediction I,20,12.76559741,-0.004904717319,,,True
+b,DNS shell increment I,20,13.32062338,-0.009616692992,-0.01226220876,-0.006971177225,True
+b,Gaussian-field shell prediction I,20,13.32062338,-0.004295209798,,,True
+b,DNS shell increment I,20,13.87564936,-0.009275144206,-0.01195800629,-0.006592282126,True
+b,Gaussian-field shell prediction I,20,13.87564936,-0.003825117775,,,True
+b,DNS shell increment I,20,14.43067533,-0.009144944297,-0.01194514556,-0.006344743032,True
+b,Gaussian-field shell prediction I,20,14.43067533,-0.003463520197,,,True
+b,DNS shell increment I,20,14.98570131,-0.008774780277,-0.01160744504,-0.005942115514,True
+b,Gaussian-field shell prediction I,20,14.98570131,-0.003101702036,,,True
+b,DNS shell increment I,20,15.54072728,-0.00808228982,-0.01085745988,-0.005307119761,True
+b,Gaussian-field shell prediction I,20,15.54072728,-0.002692896688,,,True
+b,DNS shell increment I,20,16.09575326,-0.007589061308,-0.01034177928,-0.004836343339,True
+b,Gaussian-field shell prediction I,20,16.09575326,-0.002368342936,,,True
+b,DNS shell increment I,20,16.65077923,-0.007426717461,-0.01026807371,-0.004585361213,True
+b,Gaussian-field shell prediction I,20,16.65077923,-0.002202601903,,,True
+b,DNS shell increment I,20,17.2058052,-0.006751510329,-0.009413413901,-0.004089606758,True
+b,Gaussian-field shell prediction I,20,17.2058052,-0.001882341674,,,True
+b,DNS shell increment I,20,17.76083118,-0.006525770009,-0.009192342425,-0.003859197593,True
+b,Gaussian-field shell prediction I,20,17.76083118,-0.001738727906,,,True
+c,DNS cumulative fraction of own total T,18,0.5550259743,0.006639742449,0.00511204017,0.008154611074,True
+c,DNS cumulative fraction of own total T,18,1.110051949,0.01822242868,0.01412482795,0.02229668377,True
+c,DNS cumulative fraction of own total T,18,1.665077923,0.04388576806,0.03448284835,0.0532940869,True
+c,DNS cumulative fraction of own total T,18,2.220103897,0.06996471358,0.05561781306,0.08438998812,True
+c,DNS cumulative fraction of own total T,18,2.775129872,0.1095218762,0.08853323642,0.1308123427,True
+c,DNS cumulative fraction of own total T,18,3.330155846,0.157169125,0.1292733388,0.1857729911,True
+c,DNS cumulative fraction of own total T,18,3.88518182,0.202990052,0.1693700527,0.2378054627,True
+c,DNS cumulative fraction of own total T,18,4.440207795,0.2546989505,0.2155573853,0.2957044886,True
+c,DNS cumulative fraction of own total T,18,4.995233769,0.3125101199,0.2681074865,0.3596150787,True
+c,DNS cumulative fraction of own total T,18,5.550259743,0.3654849311,0.3168856629,0.4175964065,True
+c,DNS cumulative fraction of own total T,18,6.105285718,0.4198680884,0.3673624808,0.4767210494,True
+c,DNS cumulative fraction of own total T,18,6.660311692,0.4688811793,0.4129890954,0.5298549769,True
+c,DNS cumulative fraction of own total T,18,7.215337666,0.5188906143,0.4595147388,0.5840264101,True
+c,DNS cumulative fraction of own total T,18,7.770363641,0.5647251138,0.5019596262,0.6338138257,True
+c,DNS cumulative fraction of own total T,18,8.325389615,0.6054972734,0.5394934455,0.6782470525,True
+c,DNS cumulative fraction of own total T,18,8.880415589,0.6416197939,0.5725543369,0.717734448,True
+c,DNS cumulative fraction of own total T,18,9.435441564,0.675066881,0.603053031,0.7543312714,True
+c,DNS cumulative fraction of own total T,18,9.990467538,0.705582052,0.6307842887,0.7877439244,True
+c,DNS cumulative fraction of own total T,18,10.54549351,0.7319135327,0.6547455183,0.816482481,True
+c,DNS cumulative fraction of own total T,18,11.10051949,0.7550630519,0.6758805548,0.8415944699,True
+c,DNS cumulative fraction of own total T,18,11.65554546,0.7763883573,0.6955394449,0.8644731746,True
+c,DNS cumulative fraction of own total T,18,12.21057144,0.7935038058,0.7114796461,0.8826489623,True
+c,DNS cumulative fraction of own total T,18,12.76559741,0.8091983542,0.7263709179,0.8989910617,True
+c,DNS cumulative fraction of own total T,18,13.32062338,0.8226790718,0.7395141214,0.9126435147,True
+c,DNS cumulative fraction of own total T,18,13.87564936,0.8343333935,0.7511958614,0.9240937816,True
+c,DNS cumulative fraction of own total T,18,14.43067533,0.8446361388,0.7619110614,0.93382298,True
+c,DNS cumulative fraction of own total T,18,14.98570131,0.8536708902,0.7717054248,0.9419318947,True
+c,DNS cumulative fraction of own total T,18,15.54072728,0.8613093939,0.7803271813,0.9484051834,True
+c,DNS cumulative fraction of own total T,18,16.09575326,0.8678754345,0.7880668507,0.9536179875,True
+c,DNS cumulative fraction of own total T,18,16.65077923,0.8737659677,0.7952975976,0.9579634593,True
+c,DNS cumulative fraction of own total T,18,17.2058052,0.8787173166,0.8016480726,0.9613044005,True
+c,DNS cumulative fraction of own total T,18,17.76083118,0.883024785,0.8074054864,0.9639022392,True
+c,DNS cumulative fraction of own total T,18,19.98093508,0.8945631212,0.82430999,0.9686389619,True
+c,DNS cumulative fraction of own total T,18,22.20103897,0.9005745072,0.8346850168,0.9683495165,True
+c,DNS cumulative fraction of own total T,18,24.42114287,0.9045166622,0.8430067612,0.9658794233,True
+c,DNS cumulative fraction of own total T,18,26.64124677,0.9093123323,0.8528780849,0.9638848923,True
+c,DNS cumulative fraction of own total T,18,28.86135067,0.9162140671,0.8651227563,0.9642112123,True
+c,DNS cumulative fraction of own total T,18,31.08145456,0.9237209665,0.877322973,0.9660987095,True
+c,DNS cumulative fraction of own total T,18,33.30155846,0.9299778143,0.8870963747,0.9679625268,True
+c,DNS cumulative fraction of own total T,18,35.52166236,0.9348241209,0.8941722332,0.9697476454,True
+c,DNS cumulative fraction of own total T,18,37.74176626,0.9389367548,0.8998200326,0.9717219202,True
+c,DNS cumulative fraction of own total T,18,39.96187015,0.9427929115,0.905155757,0.9738228794,True
+c,DNS cumulative fraction of own total T,19,0.5550259743,0.006634789142,0.005633552235,0.007788595431,True
+c,DNS cumulative fraction of own total T,19,1.110051949,0.018204475,0.01549196433,0.02133024016,True
+c,DNS cumulative fraction of own total T,19,1.665077923,0.04380077681,0.0374420203,0.05112908235,True
+c,DNS cumulative fraction of own total T,19,2.220103897,0.06976148749,0.05986559288,0.08116150952,True
+c,DNS cumulative fraction of own total T,19,2.775129872,0.1089180069,0.09399690503,0.1260930168,True
+c,DNS cumulative fraction of own total T,19,3.330155846,0.1556803775,0.1351787694,0.1792473636,True
+c,DNS cumulative fraction of own total T,19,3.88518182,0.2001581633,0.174741874,0.2293231946,True
+c,DNS cumulative fraction of own total T,19,4.440207795,0.2497431314,0.2193245822,0.2845711338,True
+c,DNS cumulative fraction of own total T,19,4.995233769,0.304428782,0.2690670288,0.3447854814,True
+c,DNS cumulative fraction of own total T,19,5.550259743,0.3539635729,0.3146622153,0.3986258159,True
+c,DNS cumulative fraction of own total T,19,6.105285718,0.4044946003,0.3617172042,0.4528125299,True
+c,DNS cumulative fraction of own total T,19,6.660311692,0.4499111218,0.4044893166,0.5008220639,True
+c,DNS cumulative fraction of own total T,19,7.215337666,0.4965364162,0.4488918201,0.5493526594,True
+c,DNS cumulative fraction of own total T,19,7.770363641,0.539586555,0.4903634051,0.5933719628,True
+c,DNS cumulative fraction of own total T,19,8.325389615,0.5784244014,0.5281719876,0.6323938981,True
+c,DNS cumulative fraction of own total T,19,8.880415589,0.6133387816,0.5625184379,0.6668327816,True
+c,DNS cumulative fraction of own total T,19,9.435441564,0.6462672628,0.5952423794,0.698718135,True
+c,DNS cumulative fraction of own total T,19,9.990467538,0.6769544081,0.6259562655,0.7279951616,True
+c,DNS cumulative fraction of own total T,19,10.54549351,0.7040851483,0.6533359769,0.7534978101,True
+c,DNS cumulative fraction of own total T,19,11.10051949,0.7286840156,0.6783567387,0.7763547738,True
+c,DNS cumulative fraction of own total T,19,11.65554546,0.75210098,0.7023787563,0.7978841692,True
+c,DNS cumulative fraction of own total T,19,12.21057144,0.7714701665,0.7224025168,0.8155478942,True
+c,DNS cumulative fraction of own total T,19,12.76559741,0.7898963766,0.7416522742,0.8322047878,True
+c,DNS cumulative fraction of own total T,19,13.32062338,0.8062562796,0.7589409067,0.8468619979,True
+c,DNS cumulative fraction of own total T,19,13.87564936,0.8209633116,0.7746682605,0.8599316219,True
+c,DNS cumulative fraction of own total T,19,14.43067533,0.8344642958,0.7892652339,0.8718561512,True
+c,DNS cumulative fraction of own total T,19,14.98570131,0.8467271207,0.8026902297,0.8825980147,True
+c,DNS cumulative fraction of own total T,19,15.54072728,0.8575368393,0.8146764123,0.8919894713,True
+c,DNS cumulative fraction of own total T,19,16.09575326,0.8672543825,0.8255592515,0.9003869112,True
+c,DNS cumulative fraction of own total T,19,16.65077923,0.876514422,0.8360377632,0.9083427965,True
+c,DNS cumulative fraction of own total T,19,17.2058052,0.8846756277,0.8453219899,0.9153371091,True
+c,DNS cumulative fraction of own total T,19,17.76083118,0.8924676361,0.8542592103,0.9219848656,True
+c,DNS cumulative fraction of own total T,19,19.98093508,0.9182123666,0.8839648242,0.9440247511,True
+c,DNS cumulative fraction of own total T,19,22.20103897,0.9372203979,0.9062328765,0.9602962999,True
+c,DNS cumulative fraction of own total T,19,24.42114287,0.9513510315,0.9230383283,0.9723100597,True
+c,DNS cumulative fraction of own total T,19,26.64124677,0.9615507238,0.9356823636,0.9807571864,True
+c,DNS cumulative fraction of own total T,19,28.86135067,0.9685891846,0.9449699433,0.9862475691,True
+c,DNS cumulative fraction of own total T,19,31.08145456,0.9731686182,0.9514724083,0.9895022012,True
+c,DNS cumulative fraction of own total T,19,33.30155846,0.9763943826,0.9564435135,0.9915721239,True
+c,DNS cumulative fraction of own total T,19,35.52166236,0.9790281801,0.9607615581,0.9931776139,True
+c,DNS cumulative fraction of own total T,19,37.74176626,0.9810354857,0.9643677271,0.9942843372,True
+c,DNS cumulative fraction of own total T,19,39.96187015,0.982602345,0.9673572993,0.9950555278,True
+c,DNS cumulative fraction of own total T,20,0.5550259743,0.007568919615,0.006560862487,0.008576976743,True
+c,DNS cumulative fraction of own total T,20,1.110051949,0.02068659207,0.01798097715,0.02339220698,True
+c,DNS cumulative fraction of own total T,20,1.665077923,0.04938325666,0.04315973194,0.05560678137,True
+c,DNS cumulative fraction of own total T,20,2.220103897,0.07817281169,0.0686417894,0.08770383399,True
+c,DNS cumulative fraction of own total T,20,2.775129872,0.1209397163,0.106884783,0.1349946496,True
+c,DNS cumulative fraction of own total T,20,3.330155846,0.1712227078,0.1523430875,0.190102328,True
+c,DNS cumulative fraction of own total T,20,3.88518182,0.2183766703,0.1954348658,0.2413184749,True
+c,DNS cumulative fraction of own total T,20,4.440207795,0.2702806683,0.2433547905,0.2972065461,True
+c,DNS cumulative fraction of own total T,20,4.995233769,0.3269088954,0.2962265324,0.3575912583,True
+c,DNS cumulative fraction of own total T,20,5.550259743,0.3777263132,0.3442038139,0.4112488124,True
+c,DNS cumulative fraction of own total T,20,6.105285718,0.4292011912,0.3932927158,0.4651096666,True
+c,DNS cumulative fraction of own total T,20,6.660311692,0.4753004077,0.4376734062,0.5129274092,True
+c,DNS cumulative fraction of own total T,20,7.215337666,0.522306349,0.4833258121,0.5612868859,True
+c,DNS cumulative fraction of own total T,20,7.770363641,0.5655480007,0.5256828502,0.6054131512,True
+c,DNS cumulative fraction of own total T,20,8.325389615,0.6043655819,0.5640128776,0.6447182863,True
+c,DNS cumulative fraction of own total T,20,8.880415589,0.6391439356,0.5986396655,0.6796482057,True
+c,DNS cumulative fraction of own total T,20,9.435441564,0.6718064381,0.6314542253,0.7121586509,True
+c,DNS cumulative fraction of own total T,20,9.990467538,0.7021512309,0.6621945726,0.7421078892,True
+c,DNS cumulative fraction of own total T,20,10.54549351,0.7288662853,0.6895371422,0.7681954285,True
+c,DNS cumulative fraction of own total T,20,11.10051949,0.753087012,0.7145800897,0.7915939343,True
+c,DNS cumulative fraction of own total T,20,11.65554546,0.7761309241,0.7386594616,0.8136023867,True
+c,DNS cumulative fraction of own total T,20,12.21057144,0.7952838181,0.7588686182,0.8316990181,True
+c,DNS cumulative fraction of own total T,20,12.76559741,0.8136281015,0.7784278777,0.8488283252,True
+c,DNS cumulative fraction of own total T,20,13.32062338,0.8300550302,0.7961415143,0.8639685461,True
+c,DNS cumulative fraction of own total T,20,13.87564936,0.8449960623,0.8124218964,0.8775702283,True
+c,DNS cumulative fraction of own total T,20,14.43067533,0.8588424629,0.8276625348,0.8900223909,True
+c,DNS cumulative fraction of own total T,20,14.98570131,0.8715470162,0.8418070641,0.9012869683,True
+c,DNS cumulative fraction of own total T,20,15.54072728,0.8828523907,0.8545097772,0.9111950043,True
+c,DNS cumulative fraction of own total T,20,16.09575326,0.8930471514,0.866055614,0.9200386888,True
+c,DNS cumulative fraction of own total T,20,16.65077923,0.9027631881,0.8771395093,0.928386867,True
+c,DNS cumulative fraction of own total T,20,17.2058052,0.9112920992,0.8869363739,0.9356478246,True
+c,DNS cumulative fraction of own total T,20,17.76083118,0.9193468501,0.8962346243,0.9424590758,True
+c,DNS cumulative fraction of own total T,20,19.98093508,0.9446706026,0.925737047,0.9636041581,True
+c,DNS cumulative fraction of own total T,20,22.20103897,0.9613038099,0.9449616877,0.977645932,True
+c,DNS cumulative fraction of own total T,20,24.42114287,0.9719346244,0.9567555722,0.9871136766,True
+c,DNS cumulative fraction of own total T,20,26.64124677,0.9784442386,0.963900816,0.9929876612,True
+c,DNS cumulative fraction of own total T,20,28.86135067,0.9824966042,0.9686182527,0.9963749557,True
+c,DNS cumulative fraction of own total T,20,31.08145456,0.9851740222,0.9720087278,0.9983393165,True
+c,DNS cumulative fraction of own total T,20,33.30155846,0.9872359574,0.9747760697,0.999695845,True
+c,DNS cumulative fraction of own total T,20,35.52166236,0.9888928363,0.9770794773,1.000706195,True
+c,DNS cumulative fraction of own total T,20,37.74176626,0.9900693541,0.9787961562,1.001342552,True
+c,DNS cumulative fraction of own total T,20,39.96187015,0.9909907119,0.9802470267,1.001734397,True
+d,DNS cumulative fraction of own total Teig,18,0.5550259743,0.009882920816,0.007297621196,0.01239212693,True
+d,DNS cumulative fraction of own total Teig,18,1.110051949,0.02695508672,0.01998208989,0.03372553177,True
+d,DNS cumulative fraction of own total Teig,18,1.665077923,0.06408688575,0.04787313177,0.07984539726,True
+d,DNS cumulative fraction of own total Teig,18,2.220103897,0.1009370409,0.07602709401,0.1251706388,True
+d,DNS cumulative fraction of own total Teig,18,2.775129872,0.1551896126,0.1182167113,0.1912475561,True
+d,DNS cumulative fraction of own total Teig,18,3.330155846,0.2182404595,0.1683352751,0.2671046196,True
+d,DNS cumulative fraction of own total Teig,18,3.88518182,0.2766110019,0.2159162263,0.33631646,True
+d,DNS cumulative fraction of own total Teig,18,4.440207795,0.340027218,0.268739792,0.4106189923,True
+d,DNS cumulative fraction of own total Teig,18,4.995233769,0.4078851922,0.3267467408,0.4889339626,True
+d,DNS cumulative fraction of own total Teig,18,5.550259743,0.4672850808,0.3789367858,0.5563190268,True
+d,DNS cumulative fraction of own total Teig,18,6.105285718,0.5256116587,0.4315391227,0.6213406489,True
+d,DNS cumulative fraction of own total Teig,18,6.660311692,0.5759656168,0.4780101245,0.6765481874,True
+d,DNS cumulative fraction of own total Teig,18,7.215337666,0.6252834997,0.5247671466,0.7294654605,True
+d,DNS cumulative fraction of own total Teig,18,7.770363641,0.6687789879,0.5669016285,0.775259697,True
+d,DNS cumulative fraction of own total Teig,18,8.325389615,0.7062174987,0.6040210477,0.8138121895,True
+d,DNS cumulative fraction of own total Teig,18,8.880415589,0.7384798646,0.6366205365,0.8463795918,True
+d,DNS cumulative fraction of own total Teig,18,9.435441564,0.767636864,0.6666906125,0.8751346926,True
+d,DNS cumulative fraction of own total Teig,18,9.990467538,0.7936430939,0.6942786361,0.8999200104,True
+d,DNS cumulative fraction of own total Teig,18,10.54549351,0.8156870096,0.7182474569,0.9202509684,True
+d,DNS cumulative fraction of own total Teig,18,11.10051949,0.8348914682,0.7397964273,0.9371913811,True
+d,DNS cumulative fraction of own total Teig,18,11.65554546,0.8524066271,0.7601216862,0.9518576384,True
+d,DNS cumulative fraction of own total Teig,18,12.21057144,0.8663006972,0.7768392778,0.9627878231,True
+d,DNS cumulative fraction of own total Teig,18,12.76559741,0.8790272569,0.7927374738,0.9721022845,True
+d,DNS cumulative fraction of own total Teig,18,13.32062338,0.8899609855,0.8068872054,0.9795179744,True
+d,DNS cumulative fraction of own total Teig,18,13.87564936,0.8994701075,0.8196612607,0.9853843086,True
+d,DNS cumulative fraction of own total Teig,18,14.43067533,0.9078362439,0.8313131177,0.9900235205,True
+d,DNS cumulative fraction of own total Teig,18,14.98570131,0.9152942666,0.8419585153,0.9938162355,True
+d,DNS cumulative fraction of own total Teig,18,15.54072728,0.9217488222,0.8513796882,0.9968011896,True
+d,DNS cumulative fraction of own total Teig,18,16.09575326,0.9273494016,0.8597285008,0.9991320273,True
+d,DNS cumulative fraction of own total Teig,18,16.65077923,0.9324776427,0.8675102686,1.001020685,True
+d,DNS cumulative fraction of own total Teig,18,17.2058052,0.9368405836,0.8742272326,1.002462342,True
+d,DNS cumulative fraction of own total Teig,18,17.76083118,0.9407349376,0.8803548757,1.003498243,True
+d,DNS cumulative fraction of own total Teig,18,19.98093508,0.9510671411,0.8976355445,1.004214399,True
+d,DNS cumulative fraction of own total Teig,18,22.20103897,0.9552786969,0.9063174632,1.001268189,True
+d,DNS cumulative fraction of own total Teig,18,24.42114287,0.9568733424,0.9117228177,0.9969792561,True
+d,DNS cumulative fraction of own total Teig,18,26.64124677,0.9590707658,0.918368336,0.9938465955,True
+d,DNS cumulative fraction of own total Teig,18,28.86135067,0.9629756012,0.9269432148,0.9932048603,True
+d,DNS cumulative fraction of own total Teig,18,31.08145456,0.9675365742,0.9355166578,0.9942897934,True
+d,DNS cumulative fraction of own total Teig,18,33.30155846,0.9711544706,0.9424029595,0.995002359,True
+d,DNS cumulative fraction of own total Teig,18,35.52166236,0.9732709036,0.9467514832,0.9947343672,True
+d,DNS cumulative fraction of own total Teig,18,37.74176626,0.9744561768,0.9490087047,0.9943565937,True
+d,DNS cumulative fraction of own total Teig,18,39.96187015,0.9754817179,0.9504328852,0.9945160975,True
+d,DNS cumulative fraction of own total Teig,19,0.5550259743,0.008841767205,0.007198685865,0.01115149322,True
+d,DNS cumulative fraction of own total Teig,19,1.110051949,0.02421047461,0.01976421497,0.03049426501,True
+d,DNS cumulative fraction of own total Teig,19,1.665077923,0.05796898623,0.04756652119,0.07281235244,True
+d,DNS cumulative fraction of own total Teig,19,2.220103897,0.09191434417,0.07575362008,0.1151916612,True
+d,DNS cumulative fraction of own total Teig,19,2.775129872,0.1423774948,0.1180486145,0.1778032059,True
+d,DNS cumulative fraction of own total Teig,19,3.330155846,0.2015599938,0.1681591294,0.2506939542,True
+d,DNS cumulative fraction of own total Teig,19,3.88518182,0.2568612642,0.2154249087,0.3183362417,True
+d,DNS cumulative fraction of own total Teig,19,4.440207795,0.317249074,0.2675361503,0.3915455954,True
+d,DNS cumulative fraction of own total Teig,19,4.995233769,0.382355174,0.3243278524,0.4696474764,True
+d,DNS cumulative fraction of own total Teig,19,5.550259743,0.4399468628,0.3751645043,0.5378781339,True
+d,DNS cumulative fraction of own total Teig,19,6.105285718,0.4971835562,0.4264099717,0.6046016191,True
+d,DNS cumulative fraction of own total Teig,19,6.660311692,0.547117995,0.4719411097,0.6615073475,True
+d,DNS cumulative fraction of own total Teig,19,7.215337666,0.5968778303,0.5182322636,0.7167662648,True
+d,DNS cumulative fraction of own total Teig,19,7.770363641,0.6413162646,0.5606769515,0.7642749014,True
+d,DNS cumulative fraction of own total Teig,19,8.325389615,0.6801444865,0.598782236,0.8040555579,True
+d,DNS cumulative fraction of own total Teig,19,8.880415589,0.7139404711,0.6329951441,0.8368471347,True
+d,DNS cumulative fraction of own total Teig,19,9.435441564,0.7448126072,0.6652989671,0.8649192219,True
+d,DNS cumulative fraction of own total Teig,19,9.990467538,0.7728308547,0.6954996951,0.8887655227,True
+d,DNS cumulative fraction of own total Teig,19,10.54549351,0.7968691299,0.7223024744,0.9075587417,True
+d,DNS cumulative fraction of own total Teig,19,11.10051949,0.8180504439,0.7466152475,0.9228020902,True
+d,DNS cumulative fraction of own total Teig,19,11.65554546,0.8376319104,0.7697643731,0.9355959331,True
+d,DNS cumulative fraction of own total Teig,19,12.21057144,0.8534158724,0.7889159287,0.9449547315,True
+d,DNS cumulative fraction of own total Teig,19,12.76559741,0.8680027925,0.8070302294,0.9527942145,True
+d,DNS cumulative fraction of own total Teig,19,13.32062338,0.8805874107,0.8229967744,0.9588897228,True
+d,DNS cumulative fraction of own total Teig,19,13.87564936,0.8916034642,0.8372041102,0.9637778441,True
+d,DNS cumulative fraction of own total Teig,19,14.43067533,0.9015142127,0.8501351402,0.9678891936,True
+d,DNS cumulative fraction of own total Teig,19,14.98570131,0.9103239277,0.8617192772,0.971368922,True
+d,DNS cumulative fraction of own total Teig,19,15.54072728,0.9179329242,0.8717620091,0.9743143507,True
+d,DNS cumulative fraction of own total Teig,19,16.09575326,0.9246895626,0.8806508295,0.9769806756,True
+d,DNS cumulative fraction of own total Teig,19,16.65077923,0.9310403003,0.8889485331,0.9796008903,True
+d,DNS cumulative fraction of own total Teig,19,17.2058052,0.9365540199,0.896070021,0.9819674405,True
+d,DNS cumulative fraction of own total Teig,19,17.76083118,0.9416986174,0.9026483855,0.9842658111,True
+d,DNS cumulative fraction of own total Teig,19,19.98093508,0.9576486444,0.9221282155,0.9921548511,True
+d,DNS cumulative fraction of own total Teig,19,22.20103897,0.9679374688,0.9341406524,0.9971757909,True
+d,DNS cumulative fraction of own total Teig,19,24.42114287,0.9749450038,0.9421795577,1.000445909,True
+d,DNS cumulative fraction of own total Teig,19,26.64124677,0.979946775,0.9483336323,1.003045148,True
+d,DNS cumulative fraction of own total Teig,19,28.86135067,0.9833934063,0.9536171981,1.004465383,True
+d,DNS cumulative fraction of own total Teig,19,31.08145456,0.9855432332,0.9579328232,1.00470029,True
+d,DNS cumulative fraction of own total Teig,19,33.30155846,0.9873889518,0.9621902836,1.004797098,True
+d,DNS cumulative fraction of own total Teig,19,35.52166236,0.9896688705,0.966948163,1.005566228,True
+d,DNS cumulative fraction of own total Teig,19,37.74176626,0.9919223972,0.9713256785,1.006645166,True
+d,DNS cumulative fraction of own total Teig,19,39.96187015,0.993737196,0.9749200261,1.007575018,True
+d,DNS cumulative fraction of own total Teig,20,0.5550259743,0.008762000372,0.006663934987,0.01079237969,True
+d,DNS cumulative fraction of own total Teig,20,1.110051949,0.02404157173,0.01852381019,0.0293843509,True
+d,DNS cumulative fraction of own total Teig,20,1.665077923,0.05768350826,0.04549402431,0.06949913642,True
+d,DNS cumulative fraction of own total Teig,20,2.220103897,0.09144883731,0.07354851728,0.1088388729,True
+d,DNS cumulative fraction of own total Teig,20,2.775129872,0.1413175256,0.1163760193,0.1656169192,True
+d,DNS cumulative fraction of own total Teig,20,3.330155846,0.1992075578,0.1676913444,0.2300293448,True
+d,DNS cumulative fraction of own total Teig,20,3.88518182,0.2526799557,0.2163404178,0.2884110473,True
+d,DNS cumulative fraction of own total Teig,20,4.440207795,0.3106846595,0.2702048879,0.3507337594,True
+d,DNS cumulative fraction of own total Teig,20,4.995233769,0.3731168037,0.3293183725,0.4168263884,True
+d,DNS cumulative fraction of own total Teig,20,5.550259743,0.4285176232,0.382673676,0.4747205659,True
+d,DNS cumulative fraction of own total Teig,20,6.105285718,0.4841470457,0.4370695328,0.5321514625,True
+d,DNS cumulative fraction of own total Teig,20,6.660311692,0.5335907529,0.4860880145,0.5826492608,True
+d,DNS cumulative fraction of own total Teig,20,7.215337666,0.5835548231,0.5362479937,0.6331277493,True
+d,DNS cumulative fraction of own total Teig,20,7.770363641,0.6290471584,0.5824165111,0.6786840657,True
+d,DNS cumulative fraction of own total Teig,20,8.325389615,0.6693746695,0.6237573863,0.7186754319,True
+d,DNS cumulative fraction of own total Teig,20,8.880415589,0.7049960304,0.6606359854,0.7536421098,True
+d,DNS cumulative fraction of own total Teig,20,9.435441564,0.7378647248,0.695036706,0.7855018611,True
+d,DNS cumulative fraction of own total Teig,20,9.990467538,0.7677834588,0.7266616779,0.8140895498,True
+d,DNS cumulative fraction of own total Teig,20,10.54549351,0.7934800262,0.7542131082,0.8381407575,True
+d,DNS cumulative fraction of own total Teig,20,11.10051949,0.8161965834,0.7789563716,0.8588699361,True
+d,DNS cumulative fraction of own total Teig,20,11.65554546,0.8371730085,0.8021554667,0.8774946566,True
+d,DNS cumulative fraction of own total Teig,20,12.21057144,0.8541000533,0.8211070812,0.89210312,True
+d,DNS cumulative fraction of own total Teig,20,12.76559741,0.8698513693,0.8389088286,0.9053647138,True
+d,DNS cumulative fraction of own total Teig,20,13.32062338,0.8835432918,0.854449566,0.9166680828,True
+d,DNS cumulative fraction of own total Teig,20,13.87564936,0.8956634621,0.8681350566,0.9265980278,True
+d,DNS cumulative fraction of own total Teig,20,14.43067533,0.9065876682,0.8802916276,0.9355723613,True
+d,DNS cumulative fraction of own total Teig,20,14.98570131,0.9163934791,0.8909653504,0.9437750624,True
+d,DNS cumulative fraction of own total Teig,20,15.54072728,0.9249591823,0.8999951367,0.9511790908,True
+d,DNS cumulative fraction of own total Teig,20,16.09575326,0.9325738185,0.9077574013,0.9579736357,True
+d,DNS cumulative fraction of own total Teig,20,16.65077923,0.9398007117,0.9149098484,0.9646226793,True
+d,DNS cumulative fraction of own total Teig,20,17.2058052,0.9461283893,0.9210762812,0.9705402039,True
+d,DNS cumulative fraction of own total Teig,20,17.76083118,0.9521219103,0.9268562906,0.9762260615,True
+d,DNS cumulative fraction of own total Teig,20,19.98093508,0.9713069441,0.9459613683,0.9940331726,True
+d,DNS cumulative fraction of own total Teig,20,22.20103897,0.9838842543,0.959522918,1.004947439,True
+d,DNS cumulative fraction of own total Teig,20,24.42114287,0.9909686372,0.9675798056,1.010735149,True
+d,DNS cumulative fraction of own total Teig,20,26.64124677,0.9944936081,0.9721397487,1.013019289,True
+d,DNS cumulative fraction of own total Teig,20,28.86135067,0.9965597815,0.9754764918,1.013756192,True
+d,DNS cumulative fraction of own total Teig,20,31.08145456,0.9980859931,0.9782898063,1.014147406,True
+d,DNS cumulative fraction of own total Teig,20,33.30155846,0.9995298969,0.9809728997,1.014675283,True
+d,DNS cumulative fraction of own total Teig,20,35.52166236,1.000831034,0.9835497849,1.015081538,True
+d,DNS cumulative fraction of own total Teig,20,37.74176626,1.001801277,0.9857170174,1.015219667,True
+d,DNS cumulative fraction of own total Teig,20,39.96187015,1.002605056,0.987492881,1.015387444,True
+d,DNS cumulative fraction of own total Trot,18,0.5550259743,-0.04185915765,,,False
+d,DNS cumulative fraction of own total Trot,18,1.110051949,-0.1123668458,,,False
+d,DNS cumulative fraction of own total Trot,18,1.665077923,-0.2582043047,,,False
+d,DNS cumulative fraction of own total Trot,18,2.220103897,-0.3931993923,,,False
+d,DNS cumulative fraction of own total Trot,18,2.775129872,-0.5733992382,,,False
+d,DNS cumulative fraction of own total Trot,18,3.330155846,-0.7560993454,,,False
+d,DNS cumulative fraction of own total Trot,18,3.88518182,-0.8979469583,,,False
+d,DNS cumulative fraction of own total Trot,18,4.440207795,-1.02131077,,,False
+d,DNS cumulative fraction of own total Trot,18,4.995233769,-1.113740791,,,False
+d,DNS cumulative fraction of own total Trot,18,5.550259743,-1.156847401,,,False
+d,DNS cumulative fraction of own total Trot,18,6.105285718,-1.161434655,,,False
+d,DNS cumulative fraction of own total Trot,18,6.660311692,-1.132473062,,,False
+d,DNS cumulative fraction of own total Trot,18,7.215337666,-1.072122069,,,False
+d,DNS cumulative fraction of own total Trot,18,7.770363641,-0.9913096996,,,False
+d,DNS cumulative fraction of own total Trot,18,8.325389615,-0.9006857339,,,False
+d,DNS cumulative fraction of own total Trot,18,8.880415589,-0.8068379707,,,False
+d,DNS cumulative fraction of own total Trot,18,9.435441564,-0.7092363707,,,False
+d,DNS cumulative fraction of own total Trot,18,9.990467538,-0.6112939224,,,False
+d,DNS cumulative fraction of own total Trot,18,10.54549351,-0.5208456526,,,False
+d,DNS cumulative fraction of own total Trot,18,11.10051949,-0.4387011958,,,False
+d,DNS cumulative fraction of own total Trot,18,11.65554546,-0.3603984776,,,False
+d,DNS cumulative fraction of own total Trot,18,12.21057144,-0.2951101295,,,False
+d,DNS cumulative fraction of own total Trot,18,12.76559741,-0.2350319016,,,False
+d,DNS cumulative fraction of own total Trot,18,13.32062338,-0.1834631878,,,False
+d,DNS cumulative fraction of own total Trot,18,13.87564936,-0.1397292791,,,False
+d,DNS cumulative fraction of own total Trot,18,14.43067533,-0.1004662382,,,False
+d,DNS cumulative fraction of own total Trot,18,14.98570131,-0.06785288605,,,False
+d,DNS cumulative fraction of own total Trot,18,15.54072728,-0.04250947259,,,False
+d,DNS cumulative fraction of own total Trot,18,16.09575326,-0.0215058021,,,False
+d,DNS cumulative fraction of own total Trot,18,16.65077923,-0.004215857525,,,False
+d,DNS cumulative fraction of own total Trot,18,17.2058052,0.009534619995,,,False
+d,DNS cumulative fraction of own total Trot,18,17.76083118,0.02001985322,,,False
+d,DNS cumulative fraction of own total Trot,18,19.98093508,0.04959484946,,,False
+d,DNS cumulative fraction of own total Trot,18,22.20103897,0.08252112616,,,False
+d,DNS cumulative fraction of own total Trot,18,24.42114287,0.1215682347,,,False
+d,DNS cumulative fraction of own total Trot,18,26.64124677,0.1652184142,,,False
+d,DNS cumulative fraction of own total Trot,18,28.86135067,0.2169361636,,,False
+d,DNS cumulative fraction of own total Trot,18,31.08145456,0.2684968185,,,False
+d,DNS cumulative fraction of own total Trot,18,33.30155846,0.3142168798,,,False
+d,DNS cumulative fraction of own total Trot,18,35.52166236,0.3598860636,,,False
+d,DNS cumulative fraction of own total Trot,18,37.74176626,0.4077748192,,,False
+d,DNS cumulative fraction of own total Trot,18,39.96187015,0.4539603589,,,False
+d,DNS cumulative fraction of own total Trot,19,0.5550259743,0.002745223309,-0.0002335235247,0.00541422158,True
+d,DNS cumulative fraction of own total Trot,19,1.110051949,0.007619534778,-0.0004062794414,0.01478377091,True
+d,DNS cumulative fraction of own total Trot,19,1.665077923,0.01883080351,0.0001965309263,0.03535128306,True
+d,DNS cumulative fraction of own total Trot,19,2.220103897,0.03071941639,0.002006134602,0.05604845842,True
+d,DNS cumulative fraction of own total Trot,19,2.775129872,0.04994919196,0.007087799439,0.08750947531,True
+d,DNS cumulative fraction of own total Trot,19,3.330155846,0.07482239745,0.01637780174,0.1257146808,True
+d,DNS cumulative fraction of own total Trot,19,3.88518182,0.1002249345,0.0280611632,0.1627201851,True
+d,DNS cumulative fraction of own total Trot,19,4.440207795,0.1307710347,0.0443681979,0.2052082899,True
+d,DNS cumulative fraction of own total Trot,19,4.995233769,0.1670917433,0.0661422715,0.2536464011,True
+d,DNS cumulative fraction of own total Trot,19,5.550259743,0.2024271022,0.0892360605,0.2991573536,True
+d,DNS cumulative fraction of own total Trot,19,6.105285718,0.2411401011,0.1164540269,0.3474972695,True
+d,DNS cumulative fraction of own total Trot,19,6.660311692,0.2785942705,0.1446414876,0.3928791578,True
+d,DNS cumulative fraction of own total Trot,19,7.215337666,0.3196952676,0.1773591825,0.4413241189,True
+d,DNS cumulative fraction of own total Trot,19,7.770363641,0.3602986819,0.2115232633,0.4878049318,True
+d,DNS cumulative fraction of own total Trot,19,8.325389615,0.3991534906,0.2458029184,0.5310518874,True
+d,DNS cumulative fraction of own total Trot,19,8.880415589,0.4360389249,0.2799223879,0.5708558139,True
+d,DNS cumulative fraction of own total Trot,19,9.435441564,0.4725914972,0.31535805,0.6089733628,True
+d,DNS cumulative fraction of own total Trot,19,9.990467538,0.5079822931,0.3510014904,0.6447366743,True
+d,DNS cumulative fraction of own total Trot,19,10.54549351,0.5405631764,0.3854133161,0.6762984719,True
+d,DNS cumulative fraction of own total Trot,19,11.10051949,0.5711851206,0.4192187968,0.7046987374,True
+d,DNS cumulative fraction of own total Trot,19,11.65554546,0.6013617451,0.4540827771,0.7313269215,True
+d,DNS cumulative fraction of own total Trot,19,12.21057144,0.6270495114,0.4849327065,0.7529590544,True
+d,DNS cumulative fraction of own total Trot,19,12.76559741,0.6522420646,0.5163328061,0.7731628243,True
+d,DNS cumulative fraction of own total Trot,19,13.32062338,0.6752555085,0.5460334441,0.7907113759,True
+d,DNS cumulative fraction of own total Trot,19,13.87564936,0.6964675005,0.5741331389,0.8062406456,True
+d,DNS cumulative fraction of own total Trot,19,14.43067533,0.716295896,0.6010283624,0.8202030971,True
+d,DNS cumulative fraction of own total Trot,19,14.98570131,0.7346444625,0.6263846067,0.8326769202,True
+d,DNS cumulative fraction of own total Trot,19,15.54072728,0.751095116,0.649411436,0.8435475824,True
+d,DNS cumulative fraction of own total Trot,19,16.09575326,0.7660309414,0.6705258079,0.8531873501,True
+d,DNS cumulative fraction of own total Trot,19,16.65077923,0.780418318,0.6909815997,0.8623020821,True
+d,DNS cumulative fraction of own total Trot,19,17.2058052,0.7932454386,0.7092876623,0.8703032658,True
+d,DNS cumulative fraction of own total Trot,19,17.76083118,0.8057032293,0.7271151546,0.8779674696,True
+d,DNS cumulative fraction of own total Trot,19,19.98093508,0.8487100904,0.7887917428,0.904037378,True
+d,DNS cumulative fraction of own total Trot,19,22.20103897,0.8830848033,0.8379130365,0.9251067353,True
+d,DNS cumulative fraction of own total Trot,19,24.42114287,0.9097691461,0.8739460148,0.9435932577,True
+d,DNS cumulative fraction of own total Trot,19,26.64124677,0.9291296255,0.8976654822,0.9591536366,True
+d,DNS cumulative fraction of own total Trot,19,28.86135067,0.9424983066,0.9126416982,0.9706424627,True
+d,DNS cumulative fraction of own total Trot,19,31.08145456,0.9513596657,0.9218241701,0.9782757112,True
+d,DNS cumulative fraction of own total Trot,19,33.30155846,0.9570176151,0.9273777532,0.9830542745,True
+d,DNS cumulative fraction of own total Trot,19,35.52166236,0.9602750867,0.9307701477,0.9856211442,True
+d,DNS cumulative fraction of own total Trot,19,37.74176626,0.9618484537,0.9328801886,0.9866050629,True
+d,DNS cumulative fraction of own total Trot,19,39.96187015,0.9629783457,0.9348807548,0.9869047321,True
+d,DNS cumulative fraction of own total Trot,20,0.5550259743,0.006645068531,0.004758498118,0.008531638943,True
+d,DNS cumulative fraction of own total Trot,20,1.110051949,0.01808869449,0.01308296112,0.02309442787,True
+d,DNS cumulative fraction of own total Trot,20,1.665077923,0.04295603336,0.0316727658,0.05423930092,True
+d,DNS cumulative fraction of own total Trot,20,2.220103897,0.06789264366,0.05098456663,0.08480072069,True
+d,DNS cumulative fraction of own total Trot,20,2.775129872,0.1051603475,0.08084354843,0.1294771466,True
+d,DNS cumulative fraction of own total Trot,20,3.330155846,0.1495528972,0.1176868249,0.1814189694,True
+d,DNS cumulative fraction of own total Trot,20,3.88518182,0.1918142376,0.1539112342,0.229717241,True
+d,DNS cumulative fraction of own total Trot,20,4.440207795,0.2389942102,0.195351107,0.2826373134,True
+d,DNS cumulative fraction of own total Trot,20,4.995233769,0.2911282276,0.2422636909,0.3399927643,True
+d,DNS cumulative fraction of own total Trot,20,5.550259743,0.3383965305,0.2857352958,0.3910577652,True
+d,DNS cumulative fraction of own total Trot,20,6.105285718,0.3866543754,0.3309576767,0.442351074,True
+d,DNS cumulative fraction of own total Trot,20,6.660311692,0.4301638163,0.3724268149,0.4879008177,True
+d,DNS cumulative fraction of own total Trot,20,7.215337666,0.4748791578,0.4158207998,0.5339375157,True
+d,DNS cumulative fraction of own total Trot,20,7.770363641,0.5163780135,0.4567983069,0.57595772,True
+d,DNS cumulative fraction of own total Trot,20,8.325389615,0.5540263944,0.4946236559,0.6134291328,True
+d,DNS cumulative fraction of own total Trot,20,8.880415589,0.5881519732,0.5294730534,0.6468308929,True
+d,DNS cumulative fraction of own total Trot,20,9.435441564,0.6206548128,0.563199606,0.6781100196,True
+d,DNS cumulative fraction of own total Trot,20,9.990467538,0.6513295203,0.5955078953,0.7071511454,True
+d,DNS cumulative fraction of own total Trot,20,10.54549351,0.6788332308,0.6248854056,0.732781056,True
+d,DNS cumulative fraction of own total Trot,20,11.10051949,0.7042186973,0.6523423655,0.7560950291,True
+d,DNS cumulative fraction of own total Trot,20,11.65554546,0.7288635489,0.6793278303,0.7783992676,True
+d,DNS cumulative fraction of own total Trot,20,12.21057144,0.7497400087,0.702432893,0.7970471245,True
+d,DNS cumulative fraction of own total Trot,20,12.76559741,0.7700921324,0.7251923861,0.8149918787,True
+d,DNS cumulative fraction of own total Trot,20,13.32062338,0.7886368879,0.7461342835,0.8311394924,True
+d,DNS cumulative fraction of own total Trot,20,13.87564936,0.8057622284,0.7656401525,0.8458843043,True
+d,DNS cumulative fraction of own total Trot,20,14.43067533,0.8218714033,0.7840975683,0.8596452384,True
+d,DNS cumulative fraction of own total Trot,20,14.98570131,0.8368205711,0.8013090587,0.8723320836,True
+d,DNS cumulative fraction of own total Trot,20,15.54072728,0.8502473849,0.8168027191,0.8836920507,True
+d,DNS cumulative fraction of own total Trot,20,16.09575326,0.8624400412,0.8308491136,0.8940309687,True
+d,DNS cumulative fraction of own total Trot,20,16.65077923,0.8740835233,0.8442218412,0.9039452053,True
+d,DNS cumulative fraction of own total Trot,20,17.2058052,0.8843169392,0.8558967827,0.9127370958,True
+d,DNS cumulative fraction of own total Trot,20,17.76083118,0.8939677844,0.8668461594,0.9210894093,True
+d,DNS cumulative fraction of own total Trot,20,19.98093508,0.9240449971,0.9004446955,0.9476452987,True
+d,DNS cumulative fraction of own total Trot,20,22.20103897,0.943818851,0.922114433,0.9655232689,True
+d,DNS cumulative fraction of own total Trot,20,24.42114287,0.9571958121,0.9365271112,0.977864513,True
+d,DNS cumulative fraction of own total Trot,20,26.64124677,0.9660165572,0.9462069666,0.9858261478,True
+d,DNS cumulative fraction of own total Trot,20,28.86135067,0.9716069125,0.9526193166,0.9905945084,True
+d,DNS cumulative fraction of own total Trot,20,31.08145456,0.9751757565,0.9568430919,0.9935084211,True
+d,DNS cumulative fraction of own total Trot,20,33.30155846,0.9777162586,0.95984826,0.9955842573,True
+d,DNS cumulative fraction of own total Trot,20,35.52166236,0.9796486028,0.9620388073,0.9972583984,True
+d,DNS cumulative fraction of own total Trot,20,37.74176626,0.9809848478,0.9635330858,0.9984366097,True
+d,DNS cumulative fraction of own total Trot,20,39.96187015,0.9819972521,0.9649588156,0.9990356886,True
+not shown,DNS cumulative fraction of own total I,18,0.5550259743,-0.04877521133,,,False
+not shown,DNS cumulative fraction of own total I,18,1.110051949,-0.132081996,,,False
+not shown,DNS cumulative fraction of own total I,18,1.665077923,-0.3093722242,,,False
+not shown,DNS cumulative fraction of own total I,18,2.220103897,-0.4807863286,,,False
+not shown,DNS cumulative fraction of own total I,18,2.775129872,-0.7241060196,,,False
+not shown,DNS cumulative fraction of own total I,18,3.330155846,-0.994152109,,,False
+not shown,DNS cumulative fraction of own total I,18,3.88518182,-1.230595886,,,False
+not shown,DNS cumulative fraction of own total I,18,4.440207795,-1.470403323,,,False
+not shown,DNS cumulative fraction of own total I,18,4.995233769,-1.702168672,,,False
+not shown,DNS cumulative fraction of own total I,18,5.550259743,-1.878219299,,,False
+not shown,DNS cumulative fraction of own total I,18,6.105285718,-2.020941405,,,False
+not shown,DNS cumulative fraction of own total I,18,6.660311692,-2.114778565,,,False
+not shown,DNS cumulative fraction of own total I,18,7.215337666,-2.174034147,,,False
+not shown,DNS cumulative fraction of own total I,18,7.770363641,-2.193809743,,,False
+not shown,DNS cumulative fraction of own total I,18,8.325389615,-2.181551309,,,False
+not shown,DNS cumulative fraction of own total I,18,8.880415589,-2.145432808,,,False
+not shown,DNS cumulative fraction of own total I,18,9.435441564,-2.088453878,,,False
+not shown,DNS cumulative fraction of own total I,18,9.990467538,-2.010202575,,,False
+not shown,DNS cumulative fraction of own total I,18,10.54549351,-1.921873712,,,False
+not shown,DNS cumulative fraction of own total I,18,11.10051949,-1.827464404,,,False
+not shown,DNS cumulative fraction of own total I,18,11.65554546,-1.723636742,,,False
+not shown,DNS cumulative fraction of own total I,18,12.21057144,-1.623221966,,,False
+not shown,DNS cumulative fraction of own total I,18,12.76559741,-1.520301607,,,False
+not shown,DNS cumulative fraction of own total I,18,13.32062338,-1.423390174,,,False
+not shown,DNS cumulative fraction of own total I,18,13.87564936,-1.332185539,,,False
+not shown,DNS cumulative fraction of own total I,18,14.43067533,-1.241478744,,,False
+not shown,DNS cumulative fraction of own total I,18,14.98570131,-1.159320506,,,False
+not shown,DNS cumulative fraction of own total I,18,15.54072728,-1.088701319,,,False
+not shown,DNS cumulative fraction of own total I,18,16.09575326,-1.023434479,,,False
+not shown,DNS cumulative fraction of own total I,18,16.65077923,-0.9611273774,,,False
+not shown,DNS cumulative fraction of own total I,18,17.2058052,-0.9046107204,,,False
+not shown,DNS cumulative fraction of own total I,18,17.76083118,-0.8500609952,,,False
+not shown,DNS cumulative fraction of own total I,18,19.98093508,-0.6385609909,,,False
+not shown,DNS cumulative fraction of own total I,18,22.20103897,-0.4299492829,,,False
+not shown,DNS cumulative fraction of own total I,18,24.42114287,-0.2406553763,,,False
+not shown,DNS cumulative fraction of own total I,18,26.64124677,-0.07703047691,,,False
+not shown,DNS cumulative fraction of own total I,18,28.86135067,0.06702757642,,,False
+not shown,DNS cumulative fraction of own total I,18,31.08145456,0.1910632934,,,False
+not shown,DNS cumulative fraction of own total I,18,33.30155846,0.2957343503,,,False
+not shown,DNS cumulative fraction of own total I,18,35.52166236,0.3846088894,,,False
+not shown,DNS cumulative fraction of own total I,18,37.74176626,0.457476164,,,False
+not shown,DNS cumulative fraction of own total I,18,39.96187015,0.5195717307,,,False
+not shown,DNS cumulative fraction of own total I,19,0.5550259743,-0.02784606078,,,False
+not shown,DNS cumulative fraction of own total I,19,1.110051949,-0.07536979153,,,False
+not shown,DNS cumulative fraction of own total I,19,1.665077923,-0.1761256961,,,False
+not shown,DNS cumulative fraction of own total I,19,2.220103897,-0.272681245,,,False
+not shown,DNS cumulative fraction of own total I,19,2.775129872,-0.4073212443,,,False
+not shown,DNS cumulative fraction of own total I,19,3.330155846,-0.5523661269,,,False
+not shown,DNS cumulative fraction of own total I,19,3.88518182,-0.6745374991,,,False
+not shown,DNS cumulative fraction of own total I,19,4.440207795,-0.7936487627,,,False
+not shown,DNS cumulative fraction of own total I,19,4.995233769,-0.9039057082,,,False
+not shown,DNS cumulative fraction of own total I,19,5.550259743,-0.9838644312,,,False
+not shown,DNS cumulative fraction of own total I,19,6.105285718,-1.045207499,,,False
+not shown,DNS cumulative fraction of own total I,19,6.660311692,-1.081842045,,,False
+not shown,DNS cumulative fraction of own total I,19,7.215337666,-1.09913879,,,False
+not shown,DNS cumulative fraction of own total I,19,7.770363641,-1.095960712,,,False
+not shown,DNS cumulative fraction of own total I,19,8.325389615,-1.076113399,,,False
+not shown,DNS cumulative fraction of own total I,19,8.880415589,-1.044287705,,,False
+not shown,DNS cumulative fraction of own total I,19,9.435441564,-1.001722695,,,False
+not shown,DNS cumulative fraction of own total I,19,9.990467538,-0.9492285031,,,False
+not shown,DNS cumulative fraction of own total I,19,10.54549351,-0.8930751658,,,False
+not shown,DNS cumulative fraction of own total I,19,11.10051949,-0.8335130195,,,False
+not shown,DNS cumulative fraction of own total I,19,11.65554546,-0.7685523389,,,False
+not shown,DNS cumulative fraction of own total I,19,12.21057144,-0.7066816359,,,False
+not shown,DNS cumulative fraction of own total I,19,12.76559741,-0.6411237342,,,False
+not shown,DNS cumulative fraction of own total I,19,13.32062338,-0.5768555834,,,False
+not shown,DNS cumulative fraction of own total I,19,13.87564936,-0.513141824,,,False
+not shown,DNS cumulative fraction of own total I,19,14.43067533,-0.448678514,,,False
+not shown,DNS cumulative fraction of own total I,19,14.98570131,-0.3859235055,,,False
+not shown,DNS cumulative fraction of own total I,19,15.54072728,-0.3274295617,,,False
+not shown,DNS cumulative fraction of own total I,19,16.09575326,-0.2716336309,,,False
+not shown,DNS cumulative fraction of own total I,19,16.65077923,-0.2158291465,,,False
+not shown,DNS cumulative fraction of own total I,19,17.2058052,-0.1645904048,,,False
+not shown,DNS cumulative fraction of own total I,19,17.76083118,-0.1137829073,,,False
+not shown,DNS cumulative fraction of own total I,19,19.98093508,0.07184410152,,,False
+not shown,DNS cumulative fraction of own total I,19,22.20103897,0.2379191963,,,False
+not shown,DNS cumulative fraction of own total I,19,24.42114287,0.3846237323,,,False
+not shown,DNS cumulative fraction of own total I,19,26.64124677,0.5060429702,,,False
+not shown,DNS cumulative fraction of own total I,19,28.86135067,0.602551027,,,False
+not shown,DNS cumulative fraction of own total I,19,31.08145456,0.6749008116,,,False
+not shown,DNS cumulative fraction of own total I,19,33.30155846,0.7254305907,,,False
+not shown,DNS cumulative fraction of own total I,19,35.52166236,0.7581318978,,,False
+not shown,DNS cumulative fraction of own total I,19,37.74176626,0.7781655453,,,False
+not shown,DNS cumulative fraction of own total I,19,39.96187015,0.7919923092,,,False
+not shown,DNS cumulative fraction of own total I,20,0.5550259743,-0.02898355708,-0.06851876332,-0.0140511225,False
+not shown,DNS cumulative fraction of own total I,20,1.110051949,-0.07748717593,-0.1830619077,-0.03774400088,False
+not shown,DNS cumulative fraction of own total I,20,1.665077923,-0.1760129679,-0.4157504151,-0.08628088705,False
+not shown,DNS cumulative fraction of own total I,20,2.220103897,-0.2645316182,-0.6253857786,-0.1301780704,False
+not shown,DNS cumulative fraction of own total I,20,2.775129872,-0.3768323011,-0.8941627685,-0.1853089492,False
+not shown,DNS cumulative fraction of own total I,20,3.330155846,-0.4823581716,-1.152814685,-0.2352805981,False
+not shown,DNS cumulative fraction of own total I,20,3.88518182,-0.557242703,-1.34417337,-0.2681621368,False
+not shown,DNS cumulative fraction of own total I,20,4.440207795,-0.615585003,-1.504648177,-0.2895336575,False
+not shown,DNS cumulative fraction of own total I,20,4.995233769,-0.653523926,-1.626418085,-0.296838005,False
+not shown,DNS cumulative fraction of own total I,20,5.550259743,-0.6675683654,-1.694167474,-0.2909718719,False
+not shown,DNS cumulative fraction of own total I,20,6.105285718,-0.6646272508,-1.727149074,-0.2742738459,False
+not shown,DNS cumulative fraction of own total I,20,6.660311692,-0.6479481794,-1.72810658,-0.2501482115,False
+not shown,DNS cumulative fraction of own total I,20,7.215337666,-0.6182616508,-1.702737838,-0.2176915276,False
+not shown,DNS cumulative fraction of own total I,20,7.770363641,-0.5793748931,-1.656230321,-0.1802152337,False
+not shown,DNS cumulative fraction of own total I,20,8.325389615,-0.5345753249,-1.594502476,-0.1401824814,False
+not shown,DNS cumulative fraction of own total I,20,8.880415589,-0.4860274344,-1.522463479,-0.09876379478,False
+not shown,DNS cumulative fraction of own total I,20,9.435441564,-0.432514972,-1.439036214,-0.05467830268,False
+not shown,DNS cumulative fraction of own total I,20,9.990467538,-0.3748030723,-1.345730901,-0.008492609655,False
+not shown,DNS cumulative fraction of own total I,20,10.54549351,-0.317064015,-1.249953843,0.03672530982,False
+not shown,DNS cumulative fraction of own total I,20,11.10051949,-0.2586133785,-1.151154586,0.08180876742,False
+not shown,DNS cumulative fraction of own total I,20,11.65554546,-0.1970705856,-1.045990253,0.1287954987,False
+not shown,DNS cumulative fraction of own total I,20,12.21057144,-0.1407656295,-0.9492246441,0.1715785595,False
+not shown,DNS cumulative fraction of own total I,20,12.76559741,-0.08272741519,-0.8495991009,0.2158297423,False
+not shown,DNS cumulative fraction of own total I,20,13.32062338,-0.02711599622,-0.7545980172,0.2585883251,False
+not shown,DNS cumulative fraction of own total I,20,13.87564936,0.02652031418,-0.6639260998,0.3004551233,False
+not shown,DNS cumulative fraction of own total I,20,14.43067533,0.07940370447,-0.5757724947,0.342538182,False
+not shown,DNS cumulative fraction of own total I,20,14.98570131,0.13014651,-0.4925342691,0.3838663263,False
+not shown,DNS cumulative fraction of own total I,20,15.54072728,0.1768847812,-0.4173612598,0.4229363436,False
+not shown,DNS cumulative fraction of own total I,20,16.09575326,0.2207708103,-0.348230796,0.4606136635,False
+not shown,DNS cumulative fraction of own total I,20,16.65077923,0.2637180372,-0.2820930639,0.4984867436,False
+not shown,DNS cumulative fraction of own total I,20,17.2058052,0.3027606759,-0.223082123,0.5336827921,False
+not shown,DNS cumulative fraction of own total I,20,17.76083118,0.3404979032,-0.1671446328,0.5683743955,False
+not shown,DNS cumulative fraction of own total I,20,19.98093508,0.4700051316,0.02109650917,0.6890688413,False
+not shown,DNS cumulative fraction of own total I,20,22.20103897,0.5742138785,0.1751042873,0.7826715954,False
+not shown,DNS cumulative fraction of own total I,20,24.42114287,0.6581779827,0.3035566008,0.8545069245,False
+not shown,DNS cumulative fraction of own total I,20,26.64124677,0.7214936092,0.4022168216,0.9066037895,False
+not shown,DNS cumulative fraction of own total I,20,28.86135067,0.7679020502,0.4746879296,0.9425485431,False
+not shown,DNS cumulative fraction of own total I,20,31.08145456,0.7998988181,0.5259080277,0.9635733573,False
+not shown,DNS cumulative fraction of own total I,20,33.30155846,0.8206633275,0.5621365537,0.9728340191,False
+not shown,DNS cumulative fraction of own total I,20,35.52166236,0.8350944786,0.5901814523,0.9769872091,False
+not shown,DNS cumulative fraction of own total I,20,37.74176626,0.8454490361,0.6111428304,0.980100393,False
+not shown,DNS cumulative fraction of own total I,20,39.96187015,0.8536483771,0.6274130872,0.9832580154,False
+c,DNS fraction at matched radius 4 eta,18,4,0.2136870677,0.178942448,0.2497654042,True
+c,DNS fraction at matched radius 4 eta,19,4,0.2104158018,0.1839683322,0.2407486947,True
+c,DNS fraction at matched radius 4 eta,20,4,0.2291140463,0.2053517173,0.2528763753,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,0.25,-8.847655275e-16,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,0.5,-1.758998132e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,0.75,-1.560979181e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,1,-9.268972193e-16,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,1.25,4.756668002e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,1.5,-6.825334069e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,1.75,-2.696428274e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,2,-2.721707289e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,2.25,-3.724441554e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,2.5,3.033481808e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,2.75,-1.348214137e-13,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,3,-1.17968737e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,3.25,5.392856548e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,3.5,3.74129423e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,3.75,-4.449106652e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,4,1.651562318e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,4.25,-1.061718633e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,4.5,-1.82345962e-13,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,4.75,5.729910083e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,5,5.561383316e-15,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,5.25,8.392633004e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,5.5,1.203281117e-13,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,5.75,-1.373493152e-13,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,6,1.449330197e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,6.25,-9.606025727e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,6.5,-4.010937058e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,6.75,-8.190400883e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,7,4.331137915e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,7.25,5.595088669e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,7.5,-1.786383732e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,7.75,5.729910083e-14,,,True
+d,aligned non-axisymmetric vortex cumulative fraction I,,8,-1.03475435e-13,,,True
+c,twisted tube cumulative fraction T,,0.25,0.008145901511,,,True
+d,twisted tube cumulative fraction Teig,,0.25,0.002298468162,,,True
+d,twisted tube cumulative fraction Trot,,0.25,0.03746139413,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,0.25,0,,,True
+c,twisted tube cumulative fraction T,,0.5,0.0321241488,,,True
+d,twisted tube cumulative fraction Teig,,0.5,0.009500763881,,,True
+d,twisted tube cumulative fraction Trot,,0.5,0.1455441117,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,0.5,0,,,True
+c,twisted tube cumulative fraction T,,0.75,0.07060118511,,,True
+d,twisted tube cumulative fraction Teig,,0.75,0.02243715409,,,True
+d,twisted tube cumulative fraction Trot,,0.75,0.3120664933,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,0.75,0,,,True
+c,twisted tube cumulative fraction T,,1,0.1214979044,,,True
+d,twisted tube cumulative fraction Teig,,1,0.04221485172,,,True
+d,twisted tube cumulative fraction Trot,,1,0.5189751577,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,1,0,,,True
+c,twisted tube cumulative fraction T,,1.25,0.1821851146,,,True
+d,twisted tube cumulative fraction Teig,,1.25,0.06988233866,,,True
+d,twisted tube cumulative fraction Trot,,1.25,0.7452032804,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,1.25,0,,,True
+c,twisted tube cumulative fraction T,,1.5,0.2497206568,,,True
+d,twisted tube cumulative fraction Teig,,1.5,0.1060930285,,,True
+d,twisted tube cumulative fraction Trot,,1.5,0.9697826781,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,1.5,0,,,True
+c,twisted tube cumulative fraction T,,1.75,0.3210983185,,,True
+d,twisted tube cumulative fraction Teig,,1.75,0.1508527694,,,True
+d,twisted tube cumulative fraction Trot,,1.75,1.174606489,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,1.75,0,,,True
+c,twisted tube cumulative fraction T,,2,0.3934786898,,,True
+d,twisted tube cumulative fraction Teig,,2,0.2034084904,,,True
+d,twisted tube cumulative fraction Trot,,2,1.346375661,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,2,0,,,True
+c,twisted tube cumulative fraction T,,2.25,0.4643767513,,,True
+d,twisted tube cumulative fraction Teig,,2.25,0.2622948456,,,True
+d,twisted tube cumulative fraction Trot,,2.25,1.47749315,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,2.25,0,,,True
+c,twisted tube cumulative fraction T,,2.5,0.531789355,,,True
+d,twisted tube cumulative fraction Teig,,2.5,0.3255151085,,,True
+d,twisted tube cumulative fraction Trot,,2.5,1.565923614,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,2.5,0,,,True
+c,twisted tube cumulative fraction T,,2.75,0.5942561706,,,True
+d,twisted tube cumulative fraction Teig,,2.75,0.3908034698,,,True
+d,twisted tube cumulative fraction Trot,,2.75,1.614244906,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,2.75,0,,,True
+c,twisted tube cumulative fraction T,,3,0.6508580077,,,True
+d,twisted tube cumulative fraction Teig,,3,0.4559048808,,,True
+d,twisted tube cumulative fraction Trot,,3,1.628235023,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,3,0,,,True
+c,twisted tube cumulative fraction T,,3.25,0.7011646805,,,True
+d,twisted tube cumulative fraction Teig,,3.25,0.5188156736,,,True
+d,twisted tube cumulative fraction Trot,,3.25,1.615352265,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,3.25,0,,,True
+c,twisted tube cumulative fraction T,,3.5,0.7451493996,,,True
+d,twisted tube cumulative fraction Teig,,3.5,0.5779479462,,,True
+d,twisted tube cumulative fraction Trot,,3.5,1.583396316,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,3.5,0,,,True
+c,twisted tube cumulative fraction T,,3.75,0.7830876721,,,True
+d,twisted tube cumulative fraction Teig,,3.75,0.6322050017,,,True
+d,twisted tube cumulative fraction Trot,,3.75,1.539522085,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,3.75,0,,,True
+c,twisted tube cumulative fraction T,,4,0.8154564153,,,True
+d,twisted tube cumulative fraction Teig,,4,0.6809763952,,,True
+d,twisted tube cumulative fraction Trot,,4,1.489657865,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,4,0,,,True
+c,twisted tube cumulative fraction T,,4.25,0.8428446604,,,True
+d,twisted tube cumulative fraction Teig,,4.25,0.7240746238,,,True
+d,twisted tube cumulative fraction Trot,,4.25,1.438285758,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,4.25,0,,,True
+c,twisted tube cumulative fraction T,,4.5,0.8658822249,,,True
+d,twisted tube cumulative fraction Teig,,4.5,0.7616400251,,,True
+d,twisted tube cumulative fraction Trot,,4.5,1.388489539,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,4.5,0,,,True
+c,twisted tube cumulative fraction T,,4.75,0.8851882417,,,True
+d,twisted tube cumulative fraction Teig,,4.75,0.7940377542,,,True
+d,twisted tube cumulative fraction Trot,,4.75,1.342161632,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,4.75,0,,,True
+c,twisted tube cumulative fraction T,,5,0.9013381438,,,True
+d,twisted tube cumulative fraction Teig,,5,0.8217639285,,,True
+d,twisted tube cumulative fraction Trot,,5,1.30027511,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,5,0,,,True
+c,twisted tube cumulative fraction T,,5.25,0.9148458177,,,True
+d,twisted tube cumulative fraction Teig,,5.25,0.8453702727,,,True
+d,twisted tube cumulative fraction Trot,,5.25,1.263154162,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,5.25,0,,,True
+c,twisted tube cumulative fraction T,,5.5,0.9261569803,,,True
+d,twisted tube cumulative fraction Teig,,5.5,0.8654100298,,,True
+d,twisted tube cumulative fraction Trot,,5.5,1.230705433,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,5.5,0,,,True
+c,twisted tube cumulative fraction T,,5.75,0.93565003,,,True
+d,twisted tube cumulative fraction Teig,,5.75,0.8824035029,,,True
+d,twisted tube cumulative fraction Trot,,5.75,1.202595898,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,5.75,0,,,True
+c,twisted tube cumulative fraction T,,6,0.9436412892,,,True
+d,twisted tube cumulative fraction Teig,,6,0.8968193644,,,True
+d,twisted tube cumulative fraction Trot,,6,1.178378089,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,6,0,,,True
+c,twisted tube cumulative fraction T,,6.25,0.9503923606,,,True
+d,twisted tube cumulative fraction Teig,,6.25,0.909067305,,,True
+d,twisted tube cumulative fraction Trot,,6.25,1.157571184,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,6.25,0,,,True
+c,twisted tube cumulative fraction T,,6.5,0.9561180849,,,True
+d,twisted tube cumulative fraction Teig,,6.5,0.9194980231,,,True
+d,twisted tube cumulative fraction Trot,,6.5,1.139708917,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,6.5,0,,,True
+c,twisted tube cumulative fraction T,,6.75,0.9609941922,,,True
+d,twisted tube cumulative fraction Teig,,6.75,0.928407422,,,True
+d,twisted tube cumulative fraction Trot,,6.75,1.12436454,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,6.75,0,,,True
+c,twisted tube cumulative fraction T,,7,0.9651641798,,,True
+d,twisted tube cumulative fraction Teig,,7,0.9360428081,,,True
+d,twisted tube cumulative fraction Trot,,7,1.111161116,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,7,0,,,True
+c,twisted tube cumulative fraction T,,7.25,0.9687452382,,,True
+d,twisted tube cumulative fraction Teig,,7.25,0.9426096761,,,True
+d,twisted tube cumulative fraction Trot,,7.25,1.099773132,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,7.25,0,,,True
+c,twisted tube cumulative fraction T,,7.5,0.971833213,,,True
+d,twisted tube cumulative fraction Teig,,7.5,0.9482782668,,,True
+d,twisted tube cumulative fraction Trot,,7.5,1.089923461,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,7.5,0,,,True
+c,twisted tube cumulative fraction T,,7.75,0.9745066838,,,True
+d,twisted tube cumulative fraction Teig,,7.75,0.9531894868,,,True
+d,twisted tube cumulative fraction Trot,,7.75,1.081378211,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,7.75,0,,,True
+c,twisted tube cumulative fraction T,,8,0.9768302749,,,True
+d,twisted tube cumulative fraction Teig,,8,0.9574600355,,,True
+d,twisted tube cumulative fraction Trot,,8,1.073940935,,,True
+c,inclined tubes 15/30/45 deg cumulative fraction T,,8,0,,,True
