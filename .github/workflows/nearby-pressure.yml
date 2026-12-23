@@ -1,0 +1,25 @@
+name: Nearby-pressure results
+on:
+  push:
+    paths:
+      - 'nearby-pressure/**'
+      - '.github/workflows/nearby-pressure.yml'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: nearby-pressure
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: sha256sum -c SHA256SUMS.txt --quiet
+      - run: python code/reproduce.py
+      - run: python code/analysis/test_c5.py

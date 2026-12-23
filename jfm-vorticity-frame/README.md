@@ -1,5 +1,7 @@
 # Pressure-Hessian forcing in the vorticity frame
 
+> **Earlier version of the study (11 December 2026).** The current results are in [nearby-pressure](../nearby-pressure/README.md).
+
 **Jianou Jiang and Budimir Rosic**  
 Department of Engineering Science, University of Oxford, Parks Road, Oxford OX1 3PJ, UK  
 Corresponding author: Jianou Jiang (jianou.jiang@eng.ox.ac.uk)

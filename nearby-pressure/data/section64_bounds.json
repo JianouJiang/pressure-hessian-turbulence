@@ -1,0 +1,82 @@
+{
+ "kolmogorov": {
+  "groups": [
+   "c24",
+   "c25",
+   "c26",
+   "c30",
+   "c31",
+   "c32"
+  ],
+  "residual": 0.1,
+  "c_noV": 1.3,
+  "share_in4": 0.5,
+  "share_16_40": 0.15,
+  "x_4_8": 1.5,
+  "x_8_16": 3.0,
+  "growth": 1.5,
+  "bp_min": 0.1,
+  "predicted_held": 34,
+  "predicted_failures": [
+   "c26 share within 4 eta >= 1.5 x share 4-8 eta",
+   "c32 share within 4 eta >= 1.5 x share 4-8 eta"
+  ]
+ },
+ "timing": {
+  "ranges": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "a_lo": 0.25,
+  "a_hi": 0.75,
+  "cells": [
+   "c18",
+   "c19",
+   "c20",
+   "c24",
+   "c25",
+   "c26",
+   "c30",
+   "c31",
+   "c32"
+  ],
+  "pooled": "Z2-16"
+ },
+ "local": {
+  "groups": [
+   "c18",
+   "c19",
+   "c20",
+   "c24",
+   "c25",
+   "c26",
+   "c30",
+   "c31",
+   "c32"
+  ],
+  "S": 3.25,
+  "peak_lo": 0.85,
+  "peak_hi": 1.55,
+  "share_in4": 0.5,
+  "share_16_40": 0.1,
+  "x_4_8": 1.5,
+  "residual25": 0.1
+ },
+ "length": {
+  "primary": "K16o",
+  "groups": [
+   "c18",
+   "c19",
+   "c20",
+   "c24",
+   "c25",
+   "c26",
+   "c30",
+   "c31",
+   "c32"
+  ],
+  "need": 7,
+  "min_diff": 0.05
+ }
+}

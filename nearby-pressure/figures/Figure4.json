@@ -1,0 +1,422 @@
+{
+ "a_all_points_T_over_y": [
+  0.737582,
+  0.732867,
+  0.742297
+ ],
+ "a_all_points_kinematic_over_y": [
+  -0.499461,
+  -0.503156,
+  -0.495765
+ ],
+ "a_all_points_measured": [
+  -0.000858,
+  -0.003529,
+  0.001813
+ ],
+ "a_all_points_rhs_sum": -0.018624,
+ "a_all_points_viscous_over_y": [
+  -0.257594,
+  -0.261011,
+  -0.254177
+ ],
+ "a_control_T_over_y": [
+  0.528711,
+  0.513586,
+  0.543835
+ ],
+ "a_control_kinematic_over_y": [
+  -0.399213,
+  -0.407514,
+  -0.390912
+ ],
+ "a_control_measured": [
+  0.009391,
+  0.00592,
+  0.012862
+ ],
+ "a_control_rhs_sum": 0.004205000000000056,
+ "a_control_viscous_over_y": [
+  -0.125418,
+  -0.132039,
+  -0.118796
+ ],
+ "a_high_T_over_y": [
+  0.500327,
+  0.486656,
+  0.513998
+ ],
+ "a_high_kinematic_over_y": [
+  -0.294912,
+  -0.299765,
+  -0.290059
+ ],
+ "a_high_measured": [
+  0.038802,
+  0.033873,
+  0.043731
+ ],
+ "a_high_rhs_sum": 0.034855999999999956,
+ "a_high_viscous_over_y": [
+  -0.170598,
+  -0.178636,
+  -0.16256
+ ],
+ "a_low_T_over_y": [
+  0.388774,
+  0.379644,
+  0.397904
+ ],
+ "a_low_kinematic_over_y": [
+  -0.137041,
+  -0.138738,
+  -0.135344
+ ],
+ "a_low_measured": [
+  0.052949,
+  0.047596,
+  0.058301
+ ],
+ "a_low_rhs_sum": 0.04943699999999999,
+ "a_low_viscous_over_y": [
+  -0.202206,
+  -0.207122,
+  -0.19729
+ ],
+ "a_mid_T_over_y": [
+  0.511544,
+  0.500508,
+  0.522579
+ ],
+ "a_mid_kinematic_over_y": [
+  -0.230072,
+  -0.233298,
+  -0.226846
+ ],
+ "a_mid_measured": [
+  0.063927,
+  0.058764,
+  0.069091
+ ],
+ "a_mid_rhs_sum": 0.06077800000000001,
+ "a_mid_viscous_over_y": [
+  -0.220654,
+  -0.227178,
+  -0.21413
+ ],
+ "b_high_fitted_base_near_far": [
+  0.241116,
+  0.293135,
+  0.480762
+ ],
+ "b_high_fitted_gain_near_far": [
+  0.052019,
+  0.239646
+ ],
+ "b_high_null_base_near_far": [
+  0.132568,
+  0.163606,
+  0.36461
+ ],
+ "b_high_null_gain_near_far": [
+  0.031038,
+  0.232042
+ ],
+ "b_low_fitted_base_near_far": [
+  0.329527,
+  0.4257,
+  0.611046
+ ],
+ "b_low_fitted_gain_near_far": [
+  0.096173,
+  0.281519
+ ],
+ "b_low_null_base_near_far": [
+  0.313022,
+  0.389664,
+  0.589643
+ ],
+ "b_low_null_gain_near_far": [
+  0.076642,
+  0.276621
+ ],
+ "b_mid_fitted_base_near_far": [
+  0.329025,
+  0.409101,
+  0.59735
+ ],
+ "b_mid_fitted_gain_near_far": [
+  0.080076,
+  0.268325
+ ],
+ "b_mid_null_base_near_far": [
+  0.276869,
+  0.33443999999999996,
+  0.537964
+ ],
+ "b_mid_null_gain_near_far": [
+  0.057571,
+  0.261095
+ ],
+ "c_D1_high_2": {
+  "gain_far": [
+   0.158557,
+   0.156954,
+   0.160161
+  ],
+  "lower_limit": 0.1,
+  "passed": true
+ },
+ "c_D1_high_3": {
+  "gain_far": [
+   0.13684,
+   0.13502,
+   0.138661
+  ],
+  "lower_limit": 0.09,
+  "passed": true
+ },
+ "c_D1_low_2": {
+  "gain_far": [
+   0.214912,
+   0.212691,
+   0.217134
+  ],
+  "lower_limit": 0.1,
+  "passed": true
+ },
+ "c_D1_low_3": {
+  "gain_far": [
+   0.197081,
+   0.195006,
+   0.199157
+  ],
+  "lower_limit": 0.09,
+  "passed": true
+ },
+ "c_D1_mid_2": {
+  "gain_far": [
+   0.191087,
+   0.189208,
+   0.192965
+  ],
+  "lower_limit": 0.1,
+  "passed": true
+ },
+ "c_D1_mid_3": {
+  "gain_far": [
+   0.177407,
+   0.174923,
+   0.179891
+  ],
+  "lower_limit": 0.09,
+  "passed": true
+ },
+ "c_D2_high_2": {
+  "gain_far": [
+   0.161424,
+   0.158585,
+   0.164263
+  ],
+  "lower_limit": 0.1,
+  "passed": true
+ },
+ "c_D2_high_3": {
+  "gain_far": [
+   0.143099,
+   0.13958,
+   0.146618
+  ],
+  "lower_limit": 0.09,
+  "passed": true
+ },
+ "c_D2_low_2": {
+  "gain_far": [
+   0.217294,
+   0.214265,
+   0.220323
+  ],
+  "lower_limit": 0.1,
+  "passed": true
+ },
+ "c_D2_low_3": {
+  "gain_far": [
+   0.20328,
+   0.2001,
+   0.20646
+  ],
+  "lower_limit": 0.09,
+  "passed": true
+ },
+ "c_D2_mid_2": {
+  "gain_far": [
+   0.193541,
+   0.19118,
+   0.195903
+  ],
+  "lower_limit": 0.1,
+  "passed": true
+ },
+ "c_D2_mid_3": {
+  "gain_far": [
+   0.183354,
+   0.179798,
+   0.18691
+  ],
+  "lower_limit": 0.09,
+  "passed": true
+ },
+ "c_N1_high_2": {
+  "gain_far": [
+   0.095178,
+   0.045972,
+   0.144384
+  ],
+  "lower_limit": 0.091657,
+  "passed": false
+ },
+ "c_N1_high_3": {
+  "gain_far": [
+   0.063164,
+   0.001269,
+   0.125059
+  ],
+  "lower_limit": 0.083644,
+  "passed": false
+ },
+ "c_N1_low_2": {
+  "gain_far": [
+   0.164965,
+   0.135848,
+   0.194083
+  ],
+  "lower_limit": 0.095022,
+  "passed": true
+ },
+ "c_N1_low_3": {
+  "gain_far": [
+   0.133605,
+   0.087048,
+   0.180163
+  ],
+  "lower_limit": 0.086833,
+  "passed": true
+ },
+ "c_N1_mid_2": {
+  "gain_far": [
+   0.144127,
+   0.110485,
+   0.17777
+  ],
+  "lower_limit": 0.093056,
+  "passed": true
+ },
+ "c_N1_mid_3": {
+  "gain_far": [
+   0.108933,
+   0.06025,
+   0.157616
+  ],
+  "lower_limit": 0.084486,
+  "passed": false
+ },
+ "c_N9_high_2": {
+  "gain_far": [
+   0.120713,
+   0.097133,
+   0.144293
+  ],
+  "lower_limit": null,
+  "passed": null
+ },
+ "c_N9_high_3": {
+  "gain_far": [
+   0.103175,
+   0.076446,
+   0.129905
+  ],
+  "lower_limit": null,
+  "passed": null
+ },
+ "c_N9_low_2": {
+  "gain_far": [
+   0.191136,
+   0.173734,
+   0.208538
+  ],
+  "lower_limit": null,
+  "passed": null
+ },
+ "c_N9_low_3": {
+  "gain_far": [
+   0.174998,
+   0.150389,
+   0.199607
+  ],
+  "lower_limit": null,
+  "passed": null
+ },
+ "c_N9_mid_2": {
+  "gain_far": [
+   0.168234,
+   0.148723,
+   0.187746
+  ],
+  "lower_limit": null,
+  "passed": null
+ },
+ "c_N9_mid_3": {
+  "gain_far": [
+   0.15529,
+   0.130882,
+   0.179698
+  ],
+  "lower_limit": null,
+  "passed": null
+ },
+ "c_N9_pred_high_2": 0.150732,
+ "c_N9_pred_high_3": 0.133747,
+ "c_N9_pred_low_2": 0.204273,
+ "c_N9_pred_low_3": 0.192446,
+ "c_N9_pred_mid_2": 0.181159,
+ "c_N9_pred_mid_3": 0.173956,
+ "marker_codes": {
+  "a": [
+   [
+    "*",
+    "filled"
+   ],
+   [
+    "_",
+    "filled"
+   ]
+  ],
+  "b": [],
+  "c": [
+   [
+    "D",
+    "filled"
+   ],
+   [
+    "D",
+    "open"
+   ],
+   [
+    "^",
+    "filled"
+   ],
+   [
+    "h",
+    "filled"
+   ],
+   [
+    "s",
+    "filled"
+   ],
+   [
+    "x",
+    "filled"
+   ]
+  ]
+ }
+}
